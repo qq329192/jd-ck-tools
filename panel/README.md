@@ -1,0 +1,80 @@
+# 面板侧配套文件（豆豆面板 / 青龙）
+
+豆豆管家负责手机这半边的 CK 提取、指纹采集与推送；面板这半边要做两件事，
+才能让「CK 失效 → 自动抢救」真正闭环：
+
+1. 脚本仓库被订阅覆盖时，**补丁不丢**（`jdook_patch.py`）
+2. 补丁万一被冲掉，**20 分钟内自动补回**（`_maint_patch_guard.py` + task 300）
+
+## 文件清单
+
+| 文件 | 放到面板哪里 | 作用 |
+|---|---|---|
+| `jdook_patch.py` | `scripts/addasx233_JDOOOK/`（JDOOK 脚本目录内） | 给 `_payload/account_common.py.bin` 打两处补丁 |
+| `_maint_patch_guard.py` | `scripts/`（面板脚本根目录） | task 300 调用的守护入口，补丁在位就静默退出 |
+| `task300.json` | 不用放盘，按里面的字段在面板建任务 | 守护任务的定时定义 |
+
+## 补丁打了什么
+
+JDOOK 的脚本是加密的（`_payload/*.bin`），不能直接改源码，只能解密→替换→重加密。
+`jdook_patch.py` 打的是两处：
+
+**① `[patch:ck-soft]` 只有 `retcode=1001` 才算 Cookie 失效**
+
+原逻辑是任何非 0 码都判失效并禁用账号。但京东接口经常回 `-1001`、`1003`、
+「活动火爆」这类临时状态，账号其实好好的——一旦被禁用，手机端就要被拉起来抢救一次，
+来回折腾还容易把票彻底搞死。
+
+现在：`1001` 才判失效；其余非 0 码重试 3 次（1.5s / 2s 间隔），仍然失败就抛
+`LoginCheckUnavailable`，由 `check_login` 转成 `LOGIN_HOT` **跳过本账号**——
+不判失败、不禁用账号。
+
+**② `[patch:ck-retry]` `_cookie_entries()` 重试 3 次**
+
+面板数据库偶发锁表/IO 抖动时，原代码静默返回空列表，脚本就报「请配置环境变量 JD_COOKIE」，
+看上去像配置丢了，实际是一次读失败。现在重试 3 次（200ms 间隔）并把真实路径和异常打出来。
+
+## 部署步骤
+
+```bash
+# 1. 补丁脚本放进 JDOOK 目录（就是有 _payload/ _aes.py _key.py 的那个目录）
+cp jdook_patch.py /app/Dumb-Panel/scripts/addasx233_JDOOOK/
+
+# 2. 守护脚本放脚本根目录
+cp _maint_patch_guard.py /app/Dumb-Panel/scripts/
+
+# 3. 手动跑一次，确认打上了
+cd /app/Dumb-Panel/scripts/addasx233_JDOOOK
+/app/Dumb-Panel/deps/python/3.12/bin/python jdook_patch.py
+# 期望输出：[patch:ck-soft/const] 已打入 ... 密文校验通过 75/75
+```
+
+然后在面板「任务管理」按 `task300.json` 建任务：
+
+- 名称 `JDOOK补丁守护`，命令 `task _maint_patch_guard.py`
+- cron `*/20 * * * *`，超时 180 秒，Python 3.12，成功退出码 `0`
+
+再在「订阅管理」给 JDOOK 订阅挂上钩子（拉库完成后自动补回来）：
+
+```
+hook_script: cd /app/Dumb-Panel/scripts/addasx233_JDOOOK && python jdook_patch.py
+```
+
+## 退出码
+
+| 码 | 含义 |
+|---|---|
+| `0` | 补丁已在位，或本次已成功打入 |
+| `1` | 原文不匹配 / 解密失败 / 密文校验失败——需要人看（上游改过代码了） |
+
+## 几个坑
+
+- **幂等**。补丁靠 `# [patch:ck-soft]` 等标记判断，重复跑只会打印「已在位，跳过」。
+- **先备份再写**。改动前自动备份到 `backups/`，重加密后回读校验，不一致就不落盘。
+- **不要手改 `_payload/*.bin`**。一定走 `jdook_patch.py`，手工改容易把其它密文写坏
+  （之前就发生过一次：292 拉库和订阅钩子并发写，把 `farm_edge_sign.js.bin` 写坏，
+  签名浏览器全挂）。
+- **手工往数据库插任务后，必须再调一次 OpenAPI `PUT /api/v1/tasks/{id}`**，
+  否则面板的调度器不会热加载新任务（它只在启动和 API 变更时刷新）。
+- 补丁只在**订阅拉库覆盖之后**才有意义，所以订阅的 `hook_script` 和 task 300 缺一不可：
+  钩子管「拉完立刻补」，task 300 管「钩子没跑成也要补」。
