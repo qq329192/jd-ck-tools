@@ -1,0 +1,28 @@
+{
+  "_comment": "面板手动建任务时按下表填。id 由面板分配，这里 300 是实际运行的编号。",
+  "name": "JDOOK补丁守护",
+  "command": "task _maint_patch_guard.py",
+  "task_type": "cron",
+  "cron_expression": "*/20 * * * *",
+  "timeout": 180,
+  "python_version": "3.12",
+  "success_exit_codes": "0",
+  "enabled": true,
+  "allow_multiple_instances": false,
+  "max_retries": 0,
+  "retry_interval": 0,
+  "env_scope": "all",
+  "labels": [
+    "maintenance"
+  ],
+  "notify_on_failure": true,
+  "notify_on_success": false,
+  "subscription_hook": {
+    "subscription_id": 1,
+    "name": "JDOOOK",
+    "hook_script": "cd /app/Dumb-Panel/scripts/addasx233_JDOOOK && python jdook_patch.py",
+    "schedule": "40 */4 * * *",
+    "force_overwrite": true,
+    "note": "订阅每 4 小时拉库会用远端覆盖 _payload/，钩子在拉完后立刻重打补丁"
+  }
+}
