@@ -10,14 +10,14 @@
 
 | 文件 | 放到面板哪里 | 作用 |
 |---|---|---|
-| `jdook_patch.py` | `scripts/addasx233_JDOOOK/`（JDOOK 脚本目录内） | 给 `_payload/account_common.py.bin` 打 4 处、`jd_jrdl.py.bin` 打 2 处、`task_fish.py.bin` 打 2 处补丁 |
+| `jdook_patch.py` | `scripts/addasx233_JDOOOK/`（JDOOK 脚本目录内） | 给 `_payload/account_common.py.bin` 打 4 处、`jd_jrdl.py.bin` 打 5 处、`task_fish.py.bin` 打 2 处补丁 |
 | `_maint_patch_guard.py` | `scripts/`（面板脚本根目录） | task 300 调用的守护入口，补丁在位就静默退出 |
 | `task300.json` | 不用放盘，按里面的字段在面板建任务 | 守护任务的定时定义 |
 
 ## 补丁打了什么
 
 JDOOK 的脚本是加密的（`_payload/*.bin`），不能直接改源码，只能解密→替换→重加密。
-`jdook_patch.py` 现在打 8 处（`account_common.py.bin` 4 处、`jd_jrdl.py.bin` 2 处、
+`jdook_patch.py` 现在打 11 处（`account_common.py.bin` 4 处、`jd_jrdl.py.bin` 5 处、
 `task_fish.py.bin` 2 处）：
 
 **① `[patch:ck-soft]` 只有 `retcode=1001` 才算 Cookie 失效**
@@ -53,7 +53,35 @@ self.play_all_boxes()  # 真正有效的在线盲盒，永远轮不到
 原代码直接打印「在线盲盒 xxx：已完成」。现在区分成「已完成」和「接口没返回盒子，跳过」，
 一眼能看出当天到底是做完了还是查不到。
 
-**⑤ `[patch:fish-dev]` 京融捕鱼：deviceInfo 换成真机昆仑五元组**
+**⑤ `[patch:jrdl-ua]` + `[patch:jrdl-dev]` 金融集电量：换金融 App 的 UA 与昆仑五元组**
+
+这两处是「全部游戏都提示接口没返回盒子」的真正病根，和捕鱼那次同源。
+
+金融页 `u.jr.jd.com` 在真机上是**京东金融 App 的 WebView** 打开的，而
+`PowerClient` 继承的 `browser_ua()` 直接返回 `profile.user_agent`——那是商城
+`jdapp;android;16.2.0;...` 的 UA。用商城 UA 进来，服务端判环境不合法：
+
+- `queryGameBlindBoxRefresh` → `resultCode=0` 但 `resultData` 里没有 `data`，盒子列表为空
+- `schedule` → `{"success":false,"message":"游戏太火爆了~"}`
+
+同时 `device()` 是拿 `md5(eid_token)` 当 `fp`、`wg_token` 同时顶 `sdkToken` 和
+`token`、根本不发 `jstub`。现在改成读 `cache/accounts/<pin>.json` 的
+`extra.fin_ua` / `fin_fp` / `fin_sdk` / `fin_tok` / `fin_stub`，缺了退回原值。
+
+**⑥ `[patch:jrdl-page]` 金融集电量：上报时长要用这款游戏自己的页面**
+
+真机是在某款游戏页里调 `schedule` 的。原来整个 client 只打开 `blast2048` 首页，
+却从那个页去上报 `cloudpig` 的时长，服务端一律回「游戏太火爆」，`total` 永不增长，
+盒子永远开不了。现在 `play_boxes()` 进来先比对页面，不一致就 `close()` 重开——
+切页约 4-5 秒。
+
+**⑦ `[patch:jrdl-cap]` 金融集电量：限制每轮游戏数**
+
+切页要重开浏览器，大厅二十多款全跑会远超任务超时。默认只做 3 款，
+`JRDL_MAX_GAMES` 可调。三个补丁一起上之后实测：电量 `0 → 64`、热力值
+`9/50`、京豆 `x3`，耗时约 15 分钟（任务 `timeout=0` 不限制）。
+
+**⑧ `[patch:fish-dev]` 京融捕鱼：deviceInfo 换成真机昆仑五元组**
 
 金融线（`ms.jr.jd.com`）的 `deviceInfo` 用的是昆仑五元组，真机每次打开页面现生成：
 
@@ -74,7 +102,7 @@ self.play_all_boxes()  # 真正有效的在线盲盒，永远轮不到
 结果 MQTT 握手被业务层判「非法用户」，开炮回 `9900`。现在改读
 `cache/accounts/<pin>.json` 的 `extra.fin_fp / fin_sdk / fin_tok / fin_stub`，缺字段才退回原逻辑。
 
-**⑥ `[patch:fish-ua]` 京融捕鱼：UA 用真机金融 WebView 的**
+**⑨ `[patch:fish-ua]` 京融捕鱼：UA 用真机金融 WebView 的**
 
 `FishClient.browser_ua()` 原兜底拼的是 **iPhone** UA（`clientType=ios&iosType=iphone`），
 而 `deviceInfo` 里 `os=android`，两边自相矛盾。现在优先用 `extra.fin_ua`
