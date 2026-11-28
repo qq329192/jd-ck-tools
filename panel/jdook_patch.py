@@ -9,6 +9,11 @@
                       跳过本账号，不判失败、不禁用账号。
   2. [patch:ck-retry] _cookie_entries() 对数据库偶发锁/IO 抖动重试 3 次并打印真实错误，
                       避免静默返回空列表导致「请配置环境变量 JD_COOKIE」。
+  3. [patch:jrdl-order] jd_jrdl（金融集电量）的 do_tasks() 走 lightTaskShowFloorNew，
+                      服务端已回 1012「业务不支持」，原来会在 run() 里直接 raise，
+                      把后面真正有效的在线盲盒流程整条掐掉。改为只跳过电量任务。
+  4. [patch:jrdl-blank] jd_jrdl 的 play_boxes 把「服务端没返回盒子」误报成「已完成」，
+                      改为分别提示，方便判断当天到底有没有任务。
 
 幂等：解密后含标记即跳过该处；补丁前备份到 backups/。
 退出码：0 已应用/已存在；1 原文不匹配或校验失败（需要人看）。
@@ -94,10 +99,6 @@ OLD_NICK = '''    resp = pool.get(url, headers=headers, timeout=60).json()
     retcode = str(resp.get("retcode"))
     _login_retcodes[pin] = retcode
     if retcode != "0":
-        # 取昵称是辅助接口，它自己限流时不能当成 Cookie 失效去禁用账号
-        if "火爆" in json.dumps(resp, ensure_ascii=False):
-            print(f"账号 {pin} 昵称接口被限流，按登录有效继续")
-            return pin
         return None
 '''
 
@@ -154,6 +155,51 @@ MARK_ENTRIES = "# [patch:ck-retry] 数据库偶发锁"
 MARK_NICK = "# [patch:ck-soft] 非 0 retcode 不一律判失效"
 MARK_CHECK = "except LoginCheckUnavailable as exc:"
 
+# ===== 3. jd_jrdl（金融集电量）：电量任务接口下线后不再中断盲盒流程 =====
+JRDL_PAYLOAD = os.path.join(REPO, "_payload", "jd_jrdl.py.bin")
+
+OLD_RUN = '''    def run(self) -> None:
+        try:
+            self.do_tasks()
+            self.play_all_boxes()
+        except ApiError as exc:
+'''
+
+NEW_RUN = '''    def run(self) -> None:
+        try:
+            # [patch:jrdl-order] 电量任务(lightTaskShowFloorNew)服务端已回
+            # 1012「业务不支持」，不能让它中断后面的在线盲盒流程
+            # （真机活动页只走 schedule + queryGameBlindBoxRefresh，不调该接口）。
+            try:
+                self.do_tasks()
+            except ApiError as exc:
+                if "未登录" in str(exc):
+                    raise
+                print(f"电量任务跳过: {exc}")
+            self.play_all_boxes()
+        except ApiError as exc:
+'''
+
+MARK_RUN = "# [patch:jrdl-order]"
+
+# blank-box：区分「服务端没给盒子」和「真的做完了」，避免静默误报已完成
+OLD_BOX = '''            if not pending:
+                print(f"在线盲盒 {title}：已完成")
+                return
+'''
+
+NEW_BOX = '''            if not pending:
+                # [patch:jrdl-blank] 服务端只回 0000 不带 data 时 boxes 为空，
+                # 那是查不到任务，不是做完了，别混成一句话
+                if boxes:
+                    print(f"在线盲盒 {title}：已完成")
+                else:
+                    print(f"在线盲盒 {title}：接口没返回盒子，跳过")
+                return
+'''
+
+MARK_BOX = "# [patch:jrdl-blank]"
+
 
 def apply(text, old, new, mark, tag):
     if mark in text:
@@ -168,51 +214,77 @@ def apply(text, old, new, mark, tag):
     return text.replace(old, new, 1), True
 
 
-def main():
-    if not os.path.isfile(PAYLOAD):
-        print("找不到 %s" % PAYLOAD)
-        return 1
-    blob = open(PAYLOAD, "rb").read()
+def patch_one(payload, rules, label):
+    """把 rules 里每条 (old, new, mark, tag) 打进一个密文文件。
+
+    返回 True=有改动，False=已在位。异常向上抛给 main 统一处理。
+    """
+    if not os.path.isfile(payload):
+        print("%s 不存在，跳过: %s" % (label, payload))
+        return False
+    blob = open(payload, "rb").read()
     try:
         text = decrypt(KEY, blob).decode("utf-8")
     except Exception as exc:
-        print("解密失败: %s" % exc)
-        return 1
+        raise RuntimeError("%s 解密失败: %s" % (label, exc))
 
     changed = False
-    try:
-        text, c1 = apply(text, OLD_CONST, NEW_CONST, MARK_CONST, "[patch:ck-soft/const]")
-        text, c2 = apply(text, OLD_ENTRIES, NEW_ENTRIES, MARK_ENTRIES, "[patch:ck-retry]")
-        text, c3 = apply(text, OLD_NICK, NEW_NICK, MARK_NICK, "[patch:ck-soft/nickname]")
-        text, c4 = apply(text, OLD_CHECK, NEW_CHECK, MARK_CHECK, "[patch:ck-soft/check_login]")
-        changed = c1 or c2 or c3 or c4
-    except RuntimeError as exc:
-        print(str(exc))
-        return 1
+    for old, new, mark, tag in rules:
+        text, one = apply(text, old, new, mark, "[%s%s]" % (label, tag))
+        changed = changed or one
 
     # 先编译验证，语法错就不落盘
-    try:
-        compile(text, "account_common.py", "exec")
-    except SyntaxError as exc:
-        print("补丁后语法错误，未写入: %s" % exc)
-        return 1
+    compile(text, os.path.basename(payload).replace(".bin", ""), "exec")
 
-    if changed:
-        os.makedirs(BACKUPS, exist_ok=True)
-        stamp = time.strftime("%Y%m%d%H%M%S")
-        shutil.copy2(PAYLOAD, os.path.join(BACKUPS, "account_common.py.bin.%s" % stamp))
-        new_blob = encrypt(KEY, text.encode("utf-8"))
-        # 回读校验（HMAC + 内容一致）再落盘
-        if decrypt(KEY, new_blob).decode("utf-8") != text:
-            print("重加密回读不一致，未写入")
-            return 1
-        tmp = PAYLOAD + ".tmp"
-        with open(tmp, "wb") as handle:
-            handle.write(new_blob)
-        os.replace(tmp, PAYLOAD)
-        print("已写入 %s（%d 字节 → %d 字节）" % (PAYLOAD, len(blob), len(new_blob)))
-    else:
-        print("无需改动")
+    if not changed:
+        print("%s 无需改动" % label)
+        return False
+
+    os.makedirs(BACKUPS, exist_ok=True)
+    stamp = time.strftime("%Y%m%d%H%M%S")
+    base = os.path.basename(payload)
+    shutil.copy2(payload, os.path.join(BACKUPS, "%s.%s" % (base, stamp)))
+    new_blob = encrypt(KEY, text.encode("utf-8"))
+    # 回读校验（HMAC + 内容一致）再落盘
+    if decrypt(KEY, new_blob).decode("utf-8") != text:
+        raise RuntimeError("%s 重加密回读不一致，未写入" % label)
+    tmp = payload + ".tmp"
+    with open(tmp, "wb") as handle:
+        handle.write(new_blob)
+    os.replace(tmp, payload)
+    print("已写入 %s（%d 字节 → %d 字节）" % (payload, len(blob), len(new_blob)))
+    return True
+
+
+def main():
+    ok = True
+    try:
+        patch_one(
+            PAYLOAD,
+            [
+                (OLD_CONST, NEW_CONST, MARK_CONST, "/const"),
+                (OLD_ENTRIES, NEW_ENTRIES, MARK_ENTRIES, "/entries"),
+                (OLD_NICK, NEW_NICK, MARK_NICK, "/nickname"),
+                (OLD_CHECK, NEW_CHECK, MARK_CHECK, "/check_login"),
+            ],
+            "account_common",
+        )
+    except (RuntimeError, SyntaxError) as exc:
+        print(str(exc))
+        ok = False
+
+    try:
+        patch_one(
+            JRDL_PAYLOAD,
+            [
+                (OLD_RUN, NEW_RUN, MARK_RUN, "/order"),
+                (OLD_BOX, NEW_BOX, MARK_BOX, "/blank"),
+            ],
+            "jd_jrdl",
+        )
+    except (RuntimeError, SyntaxError) as exc:
+        print(str(exc))
+        ok = False
 
     # 全量校验：所有 payload 都能正常解密
     root = os.path.join(REPO, "_payload")
@@ -232,7 +304,7 @@ def main():
         print("密文校验失败 %d/%d: %s" % (len(bad), total, "; ".join(bad[:5])))
         return 1
     print("密文校验通过 %d/%d" % (total, total))
-    return 0
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":
