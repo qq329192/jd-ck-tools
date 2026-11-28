@@ -200,6 +200,77 @@ NEW_BOX = '''            if not pending:
 
 MARK_BOX = "# [patch:jrdl-blank]"
 
+# ===== 4. task_fish（京融捕鱼）：deviceInfo / UA 换成真机采集的金融五元组 =====
+FISH_PAYLOAD = os.path.join(REPO, "_payload", "task_fish.py.bin")
+
+OLD_DEV = '''    def device_info(self) -> str:
+        token = self.eid_token
+        return compact({
+            "eid": short_eid(token),
+            "fp": token_fp(token),
+            "sdkToken": self.wg_token,
+            "token": self.wg_token,
+            "os": self.os_name,
+            "osv": self.profile.os_version,
+        })
+'''
+
+NEW_DEV = '''    def device_info(self) -> str:
+        # [patch:fish-dev] 金融线用的是昆仑五元组（fp/sdkToken/token/jstub），
+        # 真机每次打开页面现生成，且 token 与 sdkToken 是两个不同的值。
+        # 原实现拿 md5(eid_token) 当 fp、拿 wg_token 同时顶 sdkToken 和 token、
+        # jstub 直接不发 —— MQTT 层据此判「非法用户」回 9900。这里改读
+        # cache/accounts/<pin>.json 的 extra.fin_*，没有就退回原逻辑。
+        # 注意：本模块没有 import json，必须在这里自己引，否则 NameError 会被
+        # except 吞掉，导致补丁静默失效（踩过）。
+        token = self.eid_token
+        try:
+            import json as _dj
+            _fin = _dj.loads(getattr(self.profile, "extra", "") or "{}")
+        except Exception:
+            _fin = {}
+        if not isinstance(_fin, dict):
+            _fin = {}
+        return compact({
+            "eid": short_eid(token),
+            "fp": _fin.get("fin_fp") or token_fp(token),
+            "sdkToken": _fin.get("fin_sdk") or self.wg_token,
+            "token": _fin.get("fin_tok") or self.wg_token,
+            "jstub": _fin.get("fin_stub") or "",
+            "os": self.os_name,
+            "osv": self.profile.os_version,
+        })
+'''
+
+MARK_DEV = "# [patch:fish-dev]"
+
+OLD_FUA = '''    def browser_ua(self) -> str:
+        """捕鱼页认 jdjr-app。商城 jdapp 的 UA 进不去房间，炮台也不会出来。"""
+        if "jdjr-app" in self.user_agent.lower():
+            return self.user_agent
+'''
+
+NEW_FUA = '''    def browser_ua(self) -> str:
+        """捕鱼页认 jdjr-app。商城 jdapp 的 UA 进不去房间，炮台也不会出来。"""
+        # [patch:fish-ua] extra.fin_ua 是真机金融 WebView 的原生 UA
+        # （Android + JDJR-App + jrapp 8.2.90 + OnePlus）。下面兜底拼的是
+        # iPhone UA，与 deviceInfo 里的 os=android 自相矛盾，握手会被判异常。
+        # 本模块没有 import json，必须函数内自引（同 fish-dev）。
+        try:
+            import json as _dj
+            _fin = _dj.loads(getattr(self.profile, "extra", "") or "{}")
+        except Exception:
+            _fin = {}
+        if isinstance(_fin, dict):
+            _ua = str(_fin.get("fin_ua") or "").strip()
+            if "jdjr-app" in _ua.lower():
+                return _ua
+        if "jdjr-app" in self.user_agent.lower():
+            return self.user_agent
+'''
+
+MARK_FUA = "# [patch:fish-ua]"
+
 
 def apply(text, old, new, mark, tag):
     if mark in text:
@@ -281,6 +352,19 @@ def main():
                 (OLD_BOX, NEW_BOX, MARK_BOX, "/blank"),
             ],
             "jd_jrdl",
+        )
+    except (RuntimeError, SyntaxError) as exc:
+        print(str(exc))
+        ok = False
+
+    try:
+        patch_one(
+            FISH_PAYLOAD,
+            [
+                (OLD_DEV, NEW_DEV, MARK_DEV, "/device"),
+                (OLD_FUA, NEW_FUA, MARK_FUA, "/ua"),
+            ],
+            "task_fish",
         )
     except (RuntimeError, SyntaxError) as exc:
         print(str(exc))
