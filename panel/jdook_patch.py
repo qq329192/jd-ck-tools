@@ -302,6 +302,22 @@ NEW_CAP = '''        seen = set()
 
 MARK_CAP = "# [patch:jrdl-cap]"
 
+# cap 的解除补丁：恢复不限时循环。NEW 里保留 cap 的 marker 注释，
+# 保证重跑时 stage-1 直接跳过，不会把 cap 再打回来（幂等稳定）。
+OLD_NOCAP = NEW_CAP
+NEW_NOCAP = '''        seen = set()
+        # [patch:jrdl-cap]（已解除）→ [patch:jrdl-nolimit] 不限时：
+        # 大厅全部游戏每轮都跑，任务排在深夜单独时间片执行
+        for section, title, code, uri in games:
+            if uri in seen:
+                continue
+            seen.add(uri)
+            print(f"赚电量 {section}：{title}")
+            self.play_boxes(title, code, uri)
+        # [patch:jrdl-nolimit]
+'''
+MARK_NOCAP = "# [patch:jrdl-nolimit]"
+
 # ===== 4. task_fish（京融捕鱼）：deviceInfo / UA 换成真机采集的金融五元组 =====
 FISH_PAYLOAD = os.path.join(REPO, "_payload", "task_fish.py.bin")
 
@@ -455,6 +471,7 @@ def main():
                 (OLD_CLIENT, NEW_CLIENT, MARK_CLIENT, "/ua-dev"),
                 (OLD_PAGE, NEW_PAGE, MARK_PAGE, "/page"),
                 (OLD_CAP, NEW_CAP, MARK_CAP, "/cap"),
+                (OLD_NOCAP, NEW_NOCAP, MARK_NOCAP, "/nolimit"),
             ],
             "jd_jrdl",
         )
