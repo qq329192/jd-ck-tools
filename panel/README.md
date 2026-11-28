@@ -10,14 +10,14 @@
 
 | 文件 | 放到面板哪里 | 作用 |
 |---|---|---|
-| `jdook_patch.py` | `scripts/addasx233_JDOOOK/`（JDOOK 脚本目录内） | 给 `_payload/account_common.py.bin` 打两处补丁 |
+| `jdook_patch.py` | `scripts/addasx233_JDOOOK/`（JDOOK 脚本目录内） | 给 `_payload/account_common.py.bin` 打 3 处、`jd_jrdl.py.bin` 打 2 处补丁 |
 | `_maint_patch_guard.py` | `scripts/`（面板脚本根目录） | task 300 调用的守护入口，补丁在位就静默退出 |
 | `task300.json` | 不用放盘，按里面的字段在面板建任务 | 守护任务的定时定义 |
 
 ## 补丁打了什么
 
 JDOOK 的脚本是加密的（`_payload/*.bin`），不能直接改源码，只能解密→替换→重加密。
-`jdook_patch.py` 打的是两处：
+`jdook_patch.py` 现在打 4 处（`account_common.py.bin` 3 处、`jd_jrdl.py.bin` 2 处）：
 
 **① `[patch:ck-soft]` 只有 `retcode=1001` 才算 Cookie 失效**
 
@@ -34,6 +34,24 @@ JDOOK 的脚本是加密的（`_payload/*.bin`），不能直接改源码，只�
 面板数据库偶发锁表/IO 抖动时，原代码静默返回空列表，脚本就报「请配置环境变量 JD_COOKIE」，
 看上去像配置丢了，实际是一次读失败。现在重试 3 次（200ms 间隔）并把真实路径和异常打出来。
 
+**③ `[patch:jrdl-order]` 金融集电量：一个接口下线不再拖死整条流程**
+
+`jd_jrdl` 的 `run()` 原来长这样：
+
+```python
+self.do_tasks()        # 走 lightTaskShowFloorNew，服务端已回 1012「业务不支持」
+self.play_all_boxes()  # 真正有效的在线盲盒，永远轮不到
+```
+
+`do_tasks()` 抛的 `ApiError` 不是「未登录」，被 `raise` 直接甩出去，后面整套盲盒流程全废。
+现在把 `do_tasks()` 单独 try/except，失败只打印 `电量任务跳过: ...`，继续跑盲盒。
+
+**④ `[patch:jrdl-blank]` 盲盒日志不再把「没数据」说成「已完成」**
+
+服务端只回 `resultCode=0` 但 `resultData` 里没有 `data` 时，`boxDetailList` 为空，
+原代码直接打印「在线盲盒 xxx：已完成」。现在区分成「已完成」和「接口没返回盒子，跳过」，
+一眼能看出当天到底是做完了还是查不到。
+
 ## 部署步骤
 
 ```bash
@@ -45,9 +63,12 @@ cp _maint_patch_guard.py /app/Dumb-Panel/scripts/
 
 # 3. 手动跑一次，确认打上了
 cd /app/Dumb-Panel/scripts/addasx233_JDOOOK
-/app/Dumb-Panel/deps/python/3.12/bin/python jdook_patch.py
-# 期望输出：[patch:ck-soft/const] 已打入 ... 密文校验通过 75/75
+/opt/daidai-python/3.12/bin/python jdook_patch.py
+# 期望输出：[account_common/const] 已打入 ... 密文校验通过 75/75
 ```
+
+> 容器里跑任务要带 `PYTHONPATH=/app/Dumb-Panel/deps/python/3.12/lib/python3.12/site-packages`；
+> `/app/Dumb-Panel/deps/python/3.12/bin/python` 这个路径**不存在**，别照抄旧文档。
 
 然后在面板「任务管理」按 `task300.json` 建任务：
 
@@ -78,3 +99,7 @@ hook_script: cd /app/Dumb-Panel/scripts/addasx233_JDOOOK && python jdook_patch.p
   否则面板的调度器不会热加载新任务（它只在启动和 API 变更时刷新）。
 - 补丁只在**订阅拉库覆盖之后**才有意义，所以订阅的 `hook_script` 和 task 300 缺一不可：
   钩子管「拉完立刻补」，task 300 管「钩子没跑成也要补」。
+- **上游改代码会让锚点失配，补丁会静默失效**。2026-11-27 那版就把 `query_nickname` 里的
+  「火爆」分支删了，`[patch:ck-soft/nickname]` 当场打不上，退出码 1。表现是
+  金融领豆这类脚本又开始因为非 0 码把账号禁用。遇到「原文不匹配」先解密对一下原文，
+  改 `OLD_NICK` 这类模板，别把补丁删掉。
