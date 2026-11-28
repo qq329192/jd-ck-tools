@@ -10,14 +10,15 @@
 
 | 文件 | 放到面板哪里 | 作用 |
 |---|---|---|
-| `jdook_patch.py` | `scripts/addasx233_JDOOOK/`（JDOOK 脚本目录内） | 给 `_payload/account_common.py.bin` 打 3 处、`jd_jrdl.py.bin` 打 2 处补丁 |
+| `jdook_patch.py` | `scripts/addasx233_JDOOOK/`（JDOOK 脚本目录内） | 给 `_payload/account_common.py.bin` 打 4 处、`jd_jrdl.py.bin` 打 2 处、`task_fish.py.bin` 打 2 处补丁 |
 | `_maint_patch_guard.py` | `scripts/`（面板脚本根目录） | task 300 调用的守护入口，补丁在位就静默退出 |
 | `task300.json` | 不用放盘，按里面的字段在面板建任务 | 守护任务的定时定义 |
 
 ## 补丁打了什么
 
 JDOOK 的脚本是加密的（`_payload/*.bin`），不能直接改源码，只能解密→替换→重加密。
-`jdook_patch.py` 现在打 4 处（`account_common.py.bin` 3 处、`jd_jrdl.py.bin` 2 处）：
+`jdook_patch.py` 现在打 8 处（`account_common.py.bin` 4 处、`jd_jrdl.py.bin` 2 处、
+`task_fish.py.bin` 2 处）：
 
 **① `[patch:ck-soft]` 只有 `retcode=1001` 才算 Cookie 失效**
 
@@ -51,6 +52,38 @@ self.play_all_boxes()  # 真正有效的在线盲盒，永远轮不到
 服务端只回 `resultCode=0` 但 `resultData` 里没有 `data` 时，`boxDetailList` 为空，
 原代码直接打印「在线盲盒 xxx：已完成」。现在区分成「已完成」和「接口没返回盒子，跳过」，
 一眼能看出当天到底是做完了还是查不到。
+
+**⑤ `[patch:fish-dev]` 京融捕鱼：deviceInfo 换成真机昆仑五元组**
+
+金融线（`ms.jr.jd.com`）的 `deviceInfo` 用的是昆仑五元组，真机每次打开页面现生成：
+
+```json
+{"eid":"W4MULAU7...","fp":"86f21cf0...","sdkToken":"jdd01QEOR...",
+ "token":"ZUP42EPI...","jstub":"XE2J35LJ...","os":"android","osv":"17"}
+```
+
+原实现是错的：
+
+```python
+"fp": token_fp(token),      # md5(eid_token)，不是真机 fp
+"sdkToken": self.wg_token,  # 拿 wg_token 顶
+"token": self.wg_token,     # 同一个值又顶一次（真机 token 是另一个 77 字符的值）
+# jstub 完全没发
+```
+
+结果 MQTT 握手被业务层判「非法用户」，开炮回 `9900`。现在改读
+`cache/accounts/<pin>.json` 的 `extra.fin_fp / fin_sdk / fin_tok / fin_stub`，缺字段才退回原逻辑。
+
+**⑥ `[patch:fish-ua]` 京融捕鱼：UA 用真机金融 WebView 的**
+
+`FishClient.browser_ua()` 原兜底拼的是 **iPhone** UA（`clientType=ios&iosType=iphone`），
+而 `deviceInfo` 里 `os=android`，两边自相矛盾。现在优先用 `extra.fin_ua`
+（真机 Android + JDJR-App + jrapp 8.2.90 + OnePlus）。
+
+> ⚠️ `fin_fp / fin_sdk / fin_tok / fin_stub` 是**会话级**的，页面每次打开都会重新生成。
+> 出现过期导致的 9900，就用 Reqable 在真机重开一次捕鱼页，把新的四个值写回
+> `cache/accounts/<pin>.json` 的 `extra`。`fin_ua` 是设备固定值，不用换。
+
 
 ## 部署步骤
 
