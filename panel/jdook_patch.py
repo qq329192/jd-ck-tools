@@ -200,6 +200,108 @@ NEW_BOX = '''            if not pending:
 
 MARK_BOX = "# [patch:jrdl-blank]"
 
+# ua+dev：金融页要京东金融 App 的 WebView UA 与昆仑五元组，商城 UA 一律判火爆
+OLD_CLIENT = '''class PowerClient(FinanceClient):
+    def __init__(self, cookie: str, user_agent: str = "", retries: int = 3):
+'''
+
+NEW_CLIENT = '''class PowerClient(FinanceClient):
+    def browser_ua(self) -> str:
+        # [patch:jrdl-ua] 金融页 u.jr.jd.com 在真机上是京东金融 App 的 WebView
+        # 打开的。拿商城 jdapp 的 UA 进来，schedule 一律回「游戏太火爆了~」，
+        # queryGameBlindBoxRefresh 也只回 0000 不带 data（盒子列表为空）。
+        # extra.fin_ua 是设备采集的金融原生 UA（含 application=JDJR-App）。
+        # 本模块没有 import json，必须函数内自引，否则 NameError 被吞（踩过）。
+        try:
+            import json as _dj
+            _fin = _dj.loads(getattr(self.profile, "extra", "") or "{}")
+        except Exception:
+            _fin = {}
+        if isinstance(_fin, dict):
+            _ua = str(_fin.get("fin_ua") or "").strip()
+            if "jdjr-app" in _ua.lower():
+                return _ua
+        return self.user_agent
+
+    def device(self) -> Dict[str, Any]:
+        # [patch:jrdl-dev] 金融线认昆仑五元组 fp/sdkToken/token/jstub，且
+        # token 与 sdkToken 是两个不同的值。原实现拿 md5(eid_token) 当 fp、
+        # 拿 wg_token 同时顶 sdkToken 和 token、根本不发 jstub —— 服务端据此
+        # 判环境不合法，回火爆或空 data。改读 cache/accounts/<pin>.json 的
+        # extra.fin_*，缺了就退回父类算出来的默认值。
+        base = super().device()
+        try:
+            import json as _dj
+            _fin = _dj.loads(getattr(self.profile, "extra", "") or "{}")
+        except Exception:
+            _fin = {}
+        if not isinstance(_fin, dict):
+            _fin = {}
+        base["fp"] = _fin.get("fin_fp") or base.get("fp") or ""
+        base["sdkToken"] = _fin.get("fin_sdk") or base.get("sdkToken") or ""
+        base["token"] = _fin.get("fin_tok") or self.wg_token
+        base["jstub"] = _fin.get("fin_stub") or ""
+        return base
+
+    def __init__(self, cookie: str, user_agent: str = "", retries: int = 3):
+'''
+
+MARK_CLIENT = "# [patch:jrdl-ua]"
+
+# page：真机在对应游戏页里上报时长，从固定的 blast2048 页发别的 uri 会被判火爆
+OLD_PAGE = '''    def play_boxes(self, title: str, game_code: str, uri: str) -> None:
+        stalled = 0
+        while True:
+'''
+
+NEW_PAGE = '''    def play_boxes(self, title: str, game_code: str, uri: str) -> None:
+        # [patch:jrdl-page] 真机是在这款游戏自己的页面里调 schedule 的。
+        # 从 blast2048 页去上报 cloudpig 的时长，服务端回「游戏太火爆了~」，
+        # total 永不增长，盲盒也就永远开不了。切页要重开浏览器，约 4-5 秒。
+        _want = "https://u.jr.jd.com" + uri if uri.startswith("/") else uri
+        if str(getattr(self, "page", "")) != _want:
+            self.close()
+            self.page = _want
+        stalled = 0
+        while True:
+'''
+
+MARK_PAGE = "# [patch:jrdl-page]"
+
+# cap：切页要重开浏览器，大厅二十多款全跑会远超任务超时
+OLD_CAP = '''        seen = set()
+        for section, title, code, uri in games:
+            if uri in seen:
+                continue
+            seen.add(uri)
+            print(f"赚电量 {section}：{title}")
+            self.play_boxes(title, code, uri)
+'''
+
+NEW_CAP = '''        seen = set()
+        # [patch:jrdl-cap] 换页后每款游戏都要单独开一次浏览器（约 5 秒），
+        # 大厅二十多款全跑会远超任务超时。默认只做 3 款，JRDL_MAX_GAMES 可调。
+        _cap = 3
+        try:
+            import os as _os
+            _cap = max(as_int(_os.environ.get("JRDL_MAX_GAMES", "3") or 3, 3), 1)
+        except Exception:
+            _cap = 3
+        _done = 0
+        for section, title, code, uri in games:
+            if uri in seen:
+                continue
+            if _done >= _cap:
+                print(f"在线盲盒：本次已做 {_done} 款，剩余下次再跑")
+                break
+            seen.add(uri)
+            _done += 1
+            print(f"赚电量 {section}：{title}")
+            self.play_boxes(title, code, uri)
+'''
+
+MARK_CAP = "# [patch:jrdl-cap]"
+
 # ===== 4. task_fish（京融捕鱼）：deviceInfo / UA 换成真机采集的金融五元组 =====
 FISH_PAYLOAD = os.path.join(REPO, "_payload", "task_fish.py.bin")
 
@@ -350,6 +452,9 @@ def main():
             [
                 (OLD_RUN, NEW_RUN, MARK_RUN, "/order"),
                 (OLD_BOX, NEW_BOX, MARK_BOX, "/blank"),
+                (OLD_CLIENT, NEW_CLIENT, MARK_CLIENT, "/ua-dev"),
+                (OLD_PAGE, NEW_PAGE, MARK_PAGE, "/page"),
+                (OLD_CAP, NEW_CAP, MARK_CAP, "/cap"),
             ],
             "jd_jrdl",
         )
