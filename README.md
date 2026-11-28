@@ -5,7 +5,7 @@
 **三个配套的京东 Cookie 工具 · 一站式 `提取 ▸ 校验 ▸ 上传青龙`**
 
 [![Releases](https://img.shields.io/badge/下载-Releases-2ea44f?logo=github&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases)
-[![豆豆管家](https://img.shields.io/badge/豆豆管家-v1.40.2-0df250?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.40.2)
+[![豆豆管家](https://img.shields.io/badge/豆豆管家-v1.42.7-0df250?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.42.7)
 [![JdCkCapture](https://img.shields.io/badge/JdCkCapture-v1.10.2-29b9d6?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/capture-v1.10.2)
 [![JdQlPush](https://img.shields.io/badge/JdQlPush-v1.0.0-ffbd2e?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/push-v1.0.0)
 [![License](https://img.shields.io/badge/用途-学习交流-e1251b?labelColor=0d1420&style=flat-square)](#️-重要提醒)
@@ -28,9 +28,24 @@
 
 | App | 最新版本 | 发布日期 | Tag |
 |---|---|---|---|
-| 豆豆管家 | **v1.40.2** | 2026-11-19 | [`lsp-v1.40.2`](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.40.2) |
+| 豆豆管家 | **v1.42.7** | 2026-11-28 | [`lsp-v1.42.7`](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.42.7) |
 | JdCkCapture | v1.10.2 | 2026-10-26 | [`capture-v1.10.2`](https://github.com/qq329192/jd-ck-tools/releases/tag/capture-v1.10.2) |
 | JdQlPush | v1.0.0 | 2026-10-26 | [`push-v1.0.0`](https://github.com/qq329192/jd-ck-tools/releases/tag/push-v1.0.0) |
+
+### 🧩 面板侧配套文件
+
+豆豆管家的「CK 失效自动抢救」要闭环，面板这半边也得配好——相关脚本与步骤都在
+[**`panel/`**](panel/) 目录：
+
+| 文件 | 用途 |
+|---|---|
+| [`panel/jdook_patch.py`](panel/jdook_patch.py) | 给 JDOOK 密文打「只有 1001 才判失效」补丁 |
+| [`panel/_maint_patch_guard.py`](panel/_maint_patch_guard.py) | 守护入口，订阅覆盖后负责补回 |
+| [`panel/task300.json`](panel/task300.json) | 守护任务定义（`*/20`）+ 订阅钩子配置 |
+| [`panel/README.md`](panel/README.md) | 部署步骤与常见坑 |
+
+> [!NOTE]
+> 本仓库只放**编译好的 APK 与面板侧脚本**，不含 App 源码。
 
 ## 🔄 自动更新
 
@@ -63,6 +78,7 @@ notify  → 弹窗「发现新版本」→ APK 直链
 - **H5 登录提取（App CK）**（免 root）：内置 WebView 走 `appid=100` 登录，拿 `app_open…` 开头的 **App CK（pt_key/pt_pin）**，写 `JD_COOKIE`，通用
 - **网页版 CK 提取（网页 CK）**（免 root）：电脑版扫码登录 www.jd.com 拿 **thor**，写 `WEBJD_COOKIE`，仅「网页签到中心」用。两套登录态互不认，别混用。v1.40.1 修复网页 CK 混入 pt_key 导致的「活动火爆」
 - **面板提示**（v1.39.8+）：所有"写入青龙"文案改为按实际配置动态显示「呆呆面板/青龙」，配呆呆不再误显示青龙
+- **CK 失效自愈（v1.42.7）**：面板把账号判失效后，模块的常驻巡检会在 5 分钟内发现，用 root `am start` 把京东真正拉到前台触发同步；票还有效就直接覆盖推送，票死了先**强制换票**再推，面板自动改回启用——实测恢复全过程 17 秒。拉起顺序是「先 root 拉起、失败才退闹钟」，因为 ColorOS 会静默丢弃跨包后台启动。无 root 时只记日志提示
 
 </details>
 
