@@ -5,7 +5,7 @@
 **三个配套的京东 Cookie 工具 · 一站式 `提取 ▸ 校验 ▸ 上传青龙`**
 
 [![Releases](https://img.shields.io/badge/下载-Releases-2ea44f?logo=github&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases)
-[![豆豆管家](https://img.shields.io/badge/豆豆管家-v1.42.8-0df250?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.42.8)
+[![豆豆管家](https://img.shields.io/badge/豆豆管家-v1.54.0-0df250?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.54.0)
 [![JdCkCapture](https://img.shields.io/badge/JdCkCapture-v1.10.2-29b9d6?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/capture-v1.10.2)
 [![JdQlPush](https://img.shields.io/badge/JdQlPush-v1.0.0-ffbd2e?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/push-v1.0.0)
 [![License](https://img.shields.io/badge/用途-学习交流-e1251b?labelColor=0d1420&style=flat-square)](#️-重要提醒)
@@ -28,7 +28,7 @@
 
 | App | 最新版本 | 发布日期 | Tag |
 |---|---|---|---|
-| 豆豆管家 | **v1.42.8** | 2026-11-28 | [`lsp-v1.42.8`](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.42.8) |
+| 豆豆管家 | **v1.54.0** | 2026-12-01 | [`lsp-v1.54.0`](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.54.0) |
 | JdCkCapture | v1.10.2 | 2026-10-26 | [`capture-v1.10.2`](https://github.com/qq329192/jd-ck-tools/releases/tag/capture-v1.10.2) |
 | JdQlPush | v1.0.0 | 2026-10-26 | [`push-v1.0.0`](https://github.com/qq329192/jd-ck-tools/releases/tag/push-v1.0.0) |
 
@@ -79,6 +79,8 @@ notify  → 弹窗「发现新版本」→ APK 直链
 - **网页版 CK 提取（网页 CK）**（免 root）：电脑版扫码登录 www.jd.com 拿 **thor**，写 `WEBJD_COOKIE`，仅「网页签到中心」用。两套登录态互不认，别混用。v1.40.1 修复网页 CK 混入 pt_key 导致的「活动火爆」
 - **面板提示**（v1.39.8+）：所有"写入青龙"文案改为按实际配置动态显示「呆呆面板/青龙」，配呆呆不再误显示青龙
 - **CK 失效自愈（v1.42.7）**：面板把账号判失效后，模块的常驻巡检会在 5 分钟内发现，用 root `am start` 把京东真正拉到前台触发同步；票还有效就直接覆盖推送，票死了先**强制换票**再推，面板自动改回启用——实测恢复全过程 17 秒。拉起顺序是「先 root 拉起、失败才退闹钟」，因为 ColorOS 会静默丢弃跨包后台启动。无 root 时只记日志提示
+- **App 掉登录无感恢复（v1.43~1.54）**：面板 CK 失效 + 京东 App 掉登录时自动按三级瀑布恢复——①本地快照写入 `pin+A2` ②面板 `JD_WSCK` 的 A2 回灌 ③运营商本机号一键登录。第三级不再是模拟点击：直接反射调用京东自己的按钮处理函数 `J3()`，协议勾选框用 `setChecked(true)` 直接勾上（`UnCheckBox extends CheckBox`），**全程没有一行 adb 触摸注入**。锁屏下也能跑：给登录页加 `setShowWhenLocked` + `setTurnScreenOn`，实测 18 秒内挂载成功并完成取号。新增主动预取号 `il.h.q()`，解决「登录页只显示微信登录、看不到本机号码一键登录」的问题（根因是 `ONEKEY_LOGIN_PHONENUMBER` 为空导致 `il.h.i()` 恒 false）
+- **调试广播（v1.54）**：`TEST_ONEKEY` / `TEST_PREGET` / `TEST_AGREE` / `TEST_AGREE_ON` / `TEST_LOGINPAGE` / `TEST_HEADLESS` / `TEST_HEAL`（暂停自愈做端到端验证），详见 Release 说明
 
 </details>
 
