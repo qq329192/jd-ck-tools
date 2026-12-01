@@ -1,7 +1,8 @@
 {
-  "schema": 1,
+  "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
-  "updatedAt": "2026-12-01T16:06:36+08:00",
+  "enc": "aes-256-gcm",
+  "updatedAt": "2026-12-01T16:14:30+08:00",
   "minAppVersion": "1.55.0",
   "count": 25,
   "categories": [
@@ -33,7 +34,10 @@
       "version": 1,
       "bytes": 64887,
       "sha256": "44a951dfeb1a56ba79426e31b836d32601cc70ad95b51de088eddbaed3a4c190",
-      "file": "jd_farm.js"
+      "enc": 1,
+      "cipherBytes": 64920,
+      "cipherSha256": "6db86e83e8c9402c9c7c45ec4c6c2e7df42156a7de0831de4febdc1f3e7b488e",
+      "file": "jd_farm.jds"
     },
     {
       "id": "jd_nczp",
@@ -52,7 +56,10 @@
       "version": 1,
       "bytes": 18867,
       "sha256": "c6d41469d02b9b6b118bcb8850151a2f4109513dd37a8f22450553dd65faed0a",
-      "file": "jd_nczp.js"
+      "enc": 1,
+      "cipherBytes": 18900,
+      "cipherSha256": "08dbac4b7320f63a4fb196ff79bb6c0926060df63011e93ec463fc41d6bae0e3",
+      "file": "jd_nczp.jds"
     },
     {
       "id": "jd_plantbean",
@@ -71,7 +78,10 @@
       "version": 1,
       "bytes": 17605,
       "sha256": "4a5ff3101b45d46298169526084318089bf326a22529c7fb5f821cab1bf18ecb",
-      "file": "jd_plantbean.js"
+      "enc": 1,
+      "cipherBytes": 17638,
+      "cipherSha256": "39f56aba07581608a57c3352b5c1b69c62a697de563f22cf1ec98980da0339ea",
+      "file": "jd_plantbean.jds"
     },
     {
       "id": "jd_egg",
@@ -90,7 +100,10 @@
       "version": 1,
       "bytes": 33174,
       "sha256": "539ac991c8015969f545ab7859e323b88c2b764c7a1177d6ca4ac8cb216f9d1c",
-      "file": "jd_egg.js"
+      "enc": 1,
+      "cipherBytes": 33207,
+      "cipherSha256": "6d7af5c4d1030f802a08b05d2392750c1ae3199caa2247bfc3be488da9edddd1",
+      "file": "jd_egg.jds"
     },
     {
       "id": "jd_sjq",
@@ -109,7 +122,10 @@
       "version": 1,
       "bytes": 20033,
       "sha256": "98893aed681ec9aa950601dbd2863cb1f17b49cce0bb718d13d5b6d4661b7133",
-      "file": "jd_sjq.js"
+      "enc": 1,
+      "cipherBytes": 20066,
+      "cipherSha256": "02f816cb7121f84e7e4823b4272083109653f188c2f42eff1fa09d367dd0ea1e",
+      "file": "jd_sjq.jds"
     },
     {
       "id": "jd_jdtj",
@@ -128,7 +144,10 @@
       "version": 1,
       "bytes": 19508,
       "sha256": "a85f061947aadf55fb6a82ee4f1d446139ca7d4c0719961914f2f40372965f68",
-      "file": "jd_jdtj.js"
+      "enc": 1,
+      "cipherBytes": 19541,
+      "cipherSha256": "df21ca569401a7e409d962660f68a0491502388b45182fb408e95b593d80a101",
+      "file": "jd_jdtj.jds"
     },
     {
       "id": "jd_jdjx",
@@ -147,7 +166,10 @@
       "version": 1,
       "bytes": 19022,
       "sha256": "6c734394d552c6ea04c0dd3b0da1acf0d4bfa3db46b03512a0db4cc7605b1bcc",
-      "file": "jd_jdjx.js"
+      "enc": 1,
+      "cipherBytes": 19055,
+      "cipherSha256": "c0cf26c3f4b1ec438a2ed10c312d825ece393f0723bf48e3d308750ef63ff32f",
+      "file": "jd_jdjx.jds"
     },
     {
       "id": "jd_sjg",
@@ -166,7 +188,10 @@
       "version": 1,
       "bytes": 18949,
       "sha256": "baa25549e4ee6ac791e7d414da6a54c18e81ea8ea4d468202715f05bfba88d67",
-      "file": "jd_sjg.js"
+      "enc": 1,
+      "cipherBytes": 18982,
+      "cipherSha256": "c7d4424271b087e0cb56251441fa6040a4e6bbc3e87fe7612921d65ef72b9f6d",
+      "file": "jd_sjg.jds"
     },
     {
       "id": "jd_jyzs",
@@ -185,7 +210,10 @@
       "version": 1,
       "bytes": 18832,
       "sha256": "b1cec894c0c0bd2dfe2770f9c4e27b96490cda6d04b987504fbe8511f3011eca",
-      "file": "jd_jyzs.js"
+      "enc": 1,
+      "cipherBytes": 18865,
+      "cipherSha256": "b5751a7f1b08d5149fb448dfcf06cdb4892654efb1563059a52aaf1da461a481",
+      "file": "jd_jyzs.jds"
     },
     {
       "id": "jd_sjds",
@@ -204,7 +232,10 @@
       "version": 1,
       "bytes": 18112,
       "sha256": "7bdafe31fa12d22a86e67cf9fecc7ad92bc029e8d0923b3f6dccdaf9227d9489",
-      "file": "jd_sjds.js"
+      "enc": 1,
+      "cipherBytes": 18145,
+      "cipherSha256": "246e618ad8e8d87e6ad99fe0a86aafc112523c505f0391988c18d93bd7d625e5",
+      "file": "jd_sjds.jds"
     },
     {
       "id": "jd_ttgjd",
@@ -223,7 +254,10 @@
       "version": 1,
       "bytes": 18062,
       "sha256": "ce5cd79299ce35f3fc8a510bdfd9bb4b2d4b64595f9b4b15d1b80de6cd863431",
-      "file": "jd_ttgjd.js"
+      "enc": 1,
+      "cipherBytes": 18095,
+      "cipherSha256": "1e317e72ececf9f5dee4a6c69627ed5d94ef82cb5a8123e7ec9c73997b320885",
+      "file": "jd_ttgjd.jds"
     },
     {
       "id": "jd_nfl",
@@ -242,7 +276,10 @@
       "version": 1,
       "bytes": 17136,
       "sha256": "73486e0f13aa4eb49331d091c104e0da44d459c972a7e5b73c16ba2331be78a1",
-      "file": "jd_nfl.js"
+      "enc": 1,
+      "cipherBytes": 17169,
+      "cipherSha256": "04321f73d02ab6b4113bb5faa15839d6269adc35ee551c9b021dc817673e953d",
+      "file": "jd_nfl.jds"
     },
     {
       "id": "jd_klhb",
@@ -261,7 +298,10 @@
       "version": 1,
       "bytes": 16951,
       "sha256": "a6eed06871718ae2c58ff400a6f5475846a9953c29d23ee886b01c7a6d2573f2",
-      "file": "jd_klhb.js"
+      "enc": 1,
+      "cipherBytes": 16984,
+      "cipherSha256": "73ab0e6c1406d5042233e243ef970af8de61adae295a14ce3ffa47e1ee8f17c8",
+      "file": "jd_klhb.jds"
     },
     {
       "id": "jd_zjd",
@@ -280,7 +320,10 @@
       "version": 1,
       "bytes": 13469,
       "sha256": "77d254c4554082b00c77481f8d1c98ef00e98476d826ad329fd7a0de004eb5a0",
-      "file": "jd_zjd.js"
+      "enc": 1,
+      "cipherBytes": 13502,
+      "cipherSha256": "a05dd75d115457fc701dd2a3d062b62265e88b9c9db2c6313fa20701c3adb058",
+      "file": "jd_zjd.jds"
     },
     {
       "id": "jd_qyzxld",
@@ -299,7 +342,10 @@
       "version": 1,
       "bytes": 27542,
       "sha256": "a3a225fd15ff27e5e76e46ce3ca28b75d384b5e315ae6dcf28e3e83d2a94530b",
-      "file": "jd_qyzxld.js"
+      "enc": 1,
+      "cipherBytes": 27575,
+      "cipherSha256": "4ca77f1b5d730d368d0b0340c82f47608a28a0d8bee3cf7ff397840692f0ee43",
+      "file": "jd_qyzxld.jds"
     },
     {
       "id": "jd_wyqdzx",
@@ -318,7 +364,10 @@
       "version": 1,
       "bytes": 21178,
       "sha256": "f4d20d8fb731c9a0f5639ba6581a0ceb4836a454ccba2411b6368a643f51ea21",
-      "file": "jd_wyqdzx.js"
+      "enc": 1,
+      "cipherBytes": 21211,
+      "cipherSha256": "481c46202d89664e8adccb541af9bfcf23dbf1247d18ef6fc5f55167dd99ca37",
+      "file": "jd_wyqdzx.jds"
     },
     {
       "id": "jd_qzqd",
@@ -337,7 +386,10 @@
       "version": 1,
       "bytes": 10134,
       "sha256": "e82edd945af155f04f778e4a83f3708d74c5ce580258b21ede4a1423123f956b",
-      "file": "jd_qzqd.js"
+      "enc": 1,
+      "cipherBytes": 10167,
+      "cipherSha256": "4f0ce8a0e99b39e9b2737c777def838af78cf3ab3ac264bce0543707fcf89ec3",
+      "file": "jd_qzqd.jds"
     },
     {
       "id": "jd_beansign",
@@ -356,7 +408,10 @@
       "version": 1,
       "bytes": 6911,
       "sha256": "00dbc607633b3ccd9346ac1bf16fdeed2e7e8fb062a51186ee38a05a422a8ec6",
-      "file": "jd_beansign.js"
+      "enc": 1,
+      "cipherBytes": 6944,
+      "cipherSha256": "3e9897883670fbda085777445e895bf58744e566e6f10d4afa01781982f0915b",
+      "file": "jd_beansign.jds"
     },
     {
       "id": "jd_lqzx",
@@ -375,7 +430,10 @@
       "version": 1,
       "bytes": 15406,
       "sha256": "9b6bd39068004ec9928d51a73ce57b767d90151a2763aa4ca4324c26100fe809",
-      "file": "jd_lqzx.js"
+      "enc": 1,
+      "cipherBytes": 15439,
+      "cipherSha256": "7559a4b5484bf1b83364c761811255819c967e0abe06c8ccbbba78364a39aadd",
+      "file": "jd_lqzx.jds"
     },
     {
       "id": "jd_jrtz",
@@ -394,7 +452,10 @@
       "version": 1,
       "bytes": 7479,
       "sha256": "2bcbd2caf5e4da046b2915ed7e161d821192c22585a1c775055d02384cd9d53f",
-      "file": "jd_jrtz.js"
+      "enc": 1,
+      "cipherBytes": 7512,
+      "cipherSha256": "bfc76e0c58da1bb66e790b304aa801a05b7b0bd99d53dfe2e1cdf3fe6b421d4e",
+      "file": "jd_jrtz.jds"
     },
     {
       "id": "jd_rankvote",
@@ -413,7 +474,10 @@
       "version": 1,
       "bytes": 7868,
       "sha256": "d660f3e87fdae904ac9096c24b6559cc3b702645f16233ec2dd4238104846356",
-      "file": "jd_rankvote.js"
+      "enc": 1,
+      "cipherBytes": 7901,
+      "cipherSha256": "32a3f8c327b9d7d23bf9df2505c9621c4c6a12cc5eecdbc3116df07ec579154f",
+      "file": "jd_rankvote.jds"
     },
     {
       "id": "jd_beans_7days_new",
@@ -432,7 +496,10 @@
       "version": 1,
       "bytes": 8925,
       "sha256": "3426537b19a2261041cbf02fe700a3810e74f3ecbf2cb5103daa6aed9faa66fe",
-      "file": "jd_beans_7days_new.js"
+      "enc": 1,
+      "cipherBytes": 8958,
+      "cipherSha256": "8b14a397bccb767b0b248579e7122b415c91694840e9fc3767b113c0c036e249",
+      "file": "jd_beans_7days_new.jds"
     },
     {
       "id": "jd_weblogin",
@@ -451,7 +518,10 @@
       "version": 1,
       "bytes": 3734,
       "sha256": "67baf4677adca788bde7912ed05e233f41630f2a5261c2e217273d6d3e79a576",
-      "file": "jd_weblogin.js"
+      "enc": 1,
+      "cipherBytes": 3767,
+      "cipherSha256": "81dfb117f2d0197e035706c7c2373677728a068f874672ecfab9d746e3aa06d1",
+      "file": "jd_weblogin.jds"
     },
     {
       "id": "jd_ckdump",
@@ -470,7 +540,10 @@
       "version": 1,
       "bytes": 2652,
       "sha256": "88498dbcfe2cea76661271daf57a842ec6c513732c6066dfbe6acc5019794cb6",
-      "file": "jd_ckdump.js"
+      "enc": 1,
+      "cipherBytes": 2685,
+      "cipherSha256": "cb7521fc295973fc0be1a88ea918f8cec647e33b63a68a396b2846304e20d0a4",
+      "file": "jd_ckdump.jds"
     },
     {
       "id": "jd_diag_lqzx",
@@ -489,7 +562,10 @@
       "version": 1,
       "bytes": 2141,
       "sha256": "6b7685c799c823f5ee3a8e4bcd76e4e97c3b7674b130e9bfd9312f5ad204c785",
-      "file": "jd_diag_lqzx.js"
+      "enc": 1,
+      "cipherBytes": 2174,
+      "cipherSha256": "d823a7a457781102b6b49dd699fa68a6592ac224b65909b52c6edd591f7638b8",
+      "file": "jd_diag_lqzx.jds"
     }
   ]
 }
