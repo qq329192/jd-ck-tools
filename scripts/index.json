@@ -1,0 +1,495 @@
+{
+  "schema": 1,
+  "name": "豆豆管家 · 脚本仓库",
+  "updatedAt": "2026-12-01T16:06:36+08:00",
+  "minAppVersion": "1.55.0",
+  "count": 25,
+  "categories": [
+    "农场种植",
+    "京豆任务",
+    "签到领豆",
+    "领券",
+    "金融",
+    "排行榜",
+    "统计",
+    "工具",
+    "其它"
+  ],
+  "scripts": [
+    {
+      "id": "jd_farm",
+      "name": "东东农场",
+      "desc": "东东农场：签到、浇水、做浏览任务、领取水滴奖励",
+      "category": "农场种植",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckFarm",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 64887,
+      "sha256": "44a951dfeb1a56ba79426e31b836d32601cc70ad95b51de088eddbaed3a4c190",
+      "file": "jd_farm.js"
+    },
+    {
+      "id": "jd_nczp",
+      "name": "东东农场转盘",
+      "desc": "东东农场转盘：做浏览任务换抽奖次数，自动抽奖",
+      "category": "农场种植",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3RGwW369dRh1NqubovrqZsicb2u8/index.html",
+      "match": "3RGwW369dRh1NqubovrqZsicb2u8",
+      "tokens": [
+        "__jdckNczp",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18867,
+      "sha256": "c6d41469d02b9b6b118bcb8850151a2f4109513dd37a8f22450553dd65faed0a",
+      "file": "jd_nczp.js"
+    },
+    {
+      "id": "jd_plantbean",
+      "name": "种豆得豆",
+      "desc": "种豆得豆（weGame 新版）：做任务领营养液，收营养液/京豆",
+      "category": "农场种植",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckPlant",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 17605,
+      "sha256": "4a5ff3101b45d46298169526084318089bf326a22529c7fb5f821cab1bf18ecb",
+      "file": "jd_plantbean.js"
+    },
+    {
+      "id": "jd_egg",
+      "name": "京豆任务（砸金蛋）",
+      "desc": "天天砸金蛋：拉任务清单 → 本地签名 → 直接调 do_task 上报 → 复查到账",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3iXU1kvcZaGz6Xf9L3cJ9aCS6ShN/index.html?babelChannel=ttt204",
+      "match": "3iXU1kvcZaGz6Xf9L3cJ9aCS6ShN",
+      "tokens": [
+        "__jdckEgg",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 33174,
+      "sha256": "539ac991c8015969f545ab7859e323b88c2b764c7a1177d6ca4ac8cb216f9d1c",
+      "file": "jd_egg.js"
+    },
+    {
+      "id": "jd_sjq",
+      "name": "手机圈",
+      "desc": "京喜惊喜盲盒：权益中心领浏览任务 → 开盲盒领京豆；预算有余再签圈子",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/34bpxyqcsNkowPnSfyhS1c11qwga/index.html",
+      "match": "34bpxyqcsNkowPnSfyhS1c11qwga",
+      "tokens": [
+        "__jdckSjq",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 20033,
+      "sha256": "98893aed681ec9aa950601dbd2863cb1f17b49cce0bb718d13d5b6d4661b7133",
+      "file": "jd_sjq.js"
+    },
+    {
+      "id": "jd_jdtj",
+      "name": "京东特价",
+      "desc": "京东特价：签到、首页访问、小组件、浏览会场任务领豆",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/4WMAPf9VCBdEE8Rva1AVEPH7CBbj/index.html",
+      "match": "4WMAPf9VCBdEE8Rva1AVEPH7CBbj",
+      "tokens": [
+        "__jdckJdtj",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 19508,
+      "sha256": "a85f061947aadf55fb6a82ee4f1d446139ca7d4c0719961914f2f40372965f68",
+      "file": "jd_jdtj.js"
+    },
+    {
+      "id": "jd_jdjx",
+      "name": "京东惊喜",
+      "desc": "京东惊喜：签到领豆、浏览任务领豆",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/2ZmJPVFw9P8uDQoeVgGV1dC6Dm73/index.html",
+      "match": "2ZmJPVFw9P8uDQoeVgGV1dC6Dm73",
+      "tokens": [
+        "__jdckJdjx",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 19022,
+      "sha256": "6c734394d552c6ea04c0dd3b0da1acf0d4bfa3db46b03512a0db4cc7605b1bcc",
+      "file": "jd_jdjx.js"
+    },
+    {
+      "id": "jd_sjg",
+      "name": "手机馆",
+      "desc": "手机馆：签到领豆、浏览会场任务领豆",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/Y9FVe619hMoajzqpxky1CQQJAkk/index.html",
+      "match": "Y9FVe619hMoajzqpxky1CQQJAkk",
+      "tokens": [
+        "__jdckSjg",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18949,
+      "sha256": "baa25549e4ee6ac791e7d414da6a54c18e81ea8ea4d468202715f05bfba88d67",
+      "file": "jd_sjg.js"
+    },
+    {
+      "id": "jd_jyzs",
+      "name": "交易指数",
+      "desc": "交易指数：签到领豆、浏览会场任务领豆",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3XzyjnTW4gbEk1BMxafkjP9QEKRw/index.html",
+      "match": "3XzyjnTW4gbEk1BMxafkjP9QEKRw",
+      "tokens": [
+        "__jdckJyzs",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18832,
+      "sha256": "b1cec894c0c0bd2dfe2770f9c4e27b96490cda6d04b987504fbe8511f3011eca",
+      "file": "jd_jyzs.js"
+    },
+    {
+      "id": "jd_sjds",
+      "name": "晒家大赛",
+      "desc": "晒家大赛：加入战队后做浏览/加购/品牌会员任务",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3SFeH4rzcizJHtX8DTUpfUg1JGZx/index.html",
+      "match": "3SFeH4rzcizJHtX8DTUpfUg1JGZx",
+      "tokens": [
+        "__jdckSjds",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18112,
+      "sha256": "7bdafe31fa12d22a86e67cf9fecc7ad92bc029e8d0923b3f6dccdaf9227d9489",
+      "file": "jd_sjds.js"
+    },
+    {
+      "id": "jd_ttgjd",
+      "name": "天天刮京豆",
+      "desc": "京豆频道：每日刮卡签到、做浏览任务、刮豆领京豆",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/4E1fFrgX1eGtWTc5KBNFzXMrh6xn/index.html",
+      "match": "4E1fFrgX1eGtWTc5KBNFzXMrh6xn",
+      "tokens": [
+        "__jdckTtgjd",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18062,
+      "sha256": "ce5cd79299ce35f3fc8a510bdfd9bb4b2d4b64595f9b4b15d1b80de6cd863431",
+      "file": "jd_ttgjd.js"
+    },
+    {
+      "id": "jd_nfl",
+      "name": "幸运转盘",
+      "desc": "东东农场「幸运转盘」：纯接口版（apTaskList → apStartTaskTime → apDoLimitTimeTask → weGameLottery）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3RGwW369dRh1NqubovrqZsicb2u8/index.html",
+      "match": "3RGwW369dRh1NqubovrqZsicb2u8",
+      "tokens": [
+        "__jdckNfl",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 17136,
+      "sha256": "73486e0f13aa4eb49331d091c104e0da44d459c972a7e5b73c16ba2331be78a1",
+      "file": "jd_nfl.js"
+    },
+    {
+      "id": "jd_klhb",
+      "name": "快乐红包",
+      "desc": "京东快乐红包：短链取 unpl → 浏览任务 → 交计时领红包券",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/39ievB7Rkau1Kwot6EGonLQAzZ3B/index.html",
+      "match": "39ievB7Rkau1Kwot6EGonLQAzZ3B",
+      "tokens": [
+        "__jdckKlhb",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 16951,
+      "sha256": "a6eed06871718ae2c58ff400a6f5475846a9953c29d23ee886b01c7a6d2573f2",
+      "file": "jd_klhb.js"
+    },
+    {
+      "id": "jd_zjd",
+      "name": "9.9包邮砸金蛋",
+      "desc": "只做奖励带京豆的签到与浏览任务；抽奖次数/首页进入/砸蛋不做",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3iXU1kvcZaGz6Xf9L3cJ9aCS6ShN/index.html?babelChannel=ttt204",
+      "match": "3iXU1kvcZaGz6Xf9L3cJ9aCS6ShN",
+      "tokens": [
+        "__jdckZjd",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 13469,
+      "sha256": "77d254c4554082b00c77481f8d1c98ef00e98476d826ad329fd7a0de004eb5a0",
+      "file": "jd_zjd.js"
+    },
+    {
+      "id": "jd_qyzxld",
+      "name": "权益中心领豆",
+      "desc": "京喜权益中心首访激励 + 排行榜首页进入领豆",
+      "category": "签到领豆",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/2iqSwv1JiDHxAkHAikfU6XAECFmo/index.html",
+      "match": "2iqSwv1JiDHxAkHAikfU6XAECFmo",
+      "tokens": [
+        "__jdckQyzxld",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 27542,
+      "sha256": "a3a225fd15ff27e5e76e46ce3ca28b75d384b5e315ae6dcf28e3e83d2a94530b",
+      "file": "jd_qyzxld.js"
+    },
+    {
+      "id": "jd_wyqdzx",
+      "name": "网页签到中心",
+      "desc": "京东 PC 端网页签到中心：签到领京豆 + 浏览任务，直接调 pc_interact_* 接口",
+      "category": "签到领豆",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckWebSign",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 21178,
+      "sha256": "f4d20d8fb731c9a0f5639ba6581a0ceb4836a454ccba2411b6368a643f51ea21",
+      "file": "jd_wyqdzx.js"
+    },
+    {
+      "id": "jd_qzqd",
+      "name": "圈子签到",
+      "desc": "京东圈子普通签到领京豆（多圈子批量）",
+      "category": "签到领豆",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://comment.m.jd.com/circle/home?id=13845572&source=8",
+      "match": "comment.m.jd.com",
+      "tokens": [
+        "__jdckQzqd",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 10134,
+      "sha256": "e82edd945af155f04f778e4a83f3708d74c5ce580258b21ede4a1423123f956b",
+      "file": "jd_qzqd.js"
+    },
+    {
+      "id": "jd_beansign",
+      "name": "京豆签到",
+      "desc": "京豆频道每日签到（beanDailySign）。按任务列表真实 assignmentId/itemId 提交，一次到位",
+      "category": "签到领豆",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckBeanSign",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 6911,
+      "sha256": "00dbc607633b3ccd9346ac1bf16fdeed2e7e8fb062a51186ee38a05a422a8ec6",
+      "file": "jd_beansign.js"
+    },
+    {
+      "id": "jd_lqzx",
+      "name": "领券中心",
+      "desc": "领券中心日任务：comp_data 点商品 + interact 任务列表",
+      "category": "领券",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/VAjs3vpayA513UwxL5XC4eGBXqY/index.html?babelChannel=ttt21",
+      "match": "VAjs3vpayA513UwxL5XC4eGBXqY",
+      "tokens": [
+        "__jdckLqzx",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 15406,
+      "sha256": "9b6bd39068004ec9928d51a73ce57b767d90151a2763aa4ca4324c26100fe809",
+      "file": "jd_lqzx.js"
+    },
+    {
+      "id": "jd_jrtz",
+      "name": "天天赚京豆（京东金融 Mission）",
+      "desc": "ms.jr.jd.com/gw2/generic/Mission/h5/m/queryNextBrowseMissionAndReceiveV3",
+      "category": "金融",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckJrtz",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 7479,
+      "sha256": "2bcbd2caf5e4da046b2915ed7e161d821192c22585a1c775055d02384cd9d53f",
+      "file": "jd_jrtz.js"
+    },
+    {
+      "id": "jd_rankvote",
+      "name": "排行榜做任务",
+      "desc": "京东排行榜（noteRanking）：query_TaskPanelList 拉面板 → 每个浏览任务先 actionType=1 领取 → 等 6.5s → actionType=0 上报",
+      "category": "排行榜",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/2AtWT3nUsYKt9uXycPVMG8XAM9fA/index.html",
+      "match": "2AtWT3nUsYKt9uXycPVMG8XAM9fA",
+      "tokens": [
+        "__jdckRank",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 7868,
+      "sha256": "d660f3e87fdae904ac9096c24b6559cc3b702645f16233ec2dd4238104846356",
+      "file": "jd_rankvote.js"
+    },
+    {
+      "id": "jd_beans_7days_new",
+      "name": "豆子7天统计",
+      "desc": "统计最近 7 天京豆收入/消耗和当前余额",
+      "category": "统计",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/489nMDh5uCXJqx5B3VbQTKTz5bpr/index.html",
+      "match": "489nMDh5uCXJqx5B3VbQTKTz5bpr",
+      "tokens": [
+        "__jdckBeans7",
+        "JdckBg.log"
+      ],
+      "order": "last",
+      "version": 1,
+      "bytes": 8925,
+      "sha256": "3426537b19a2261041cbf02fe700a3810e74f3ecbf2cb5103daa6aed9faa66fe",
+      "file": "jd_beans_7days_new.js"
+    },
+    {
+      "id": "jd_weblogin",
+      "name": "网页登录态获取（一次性）",
+      "desc": "打开京东网页登录页，等 thor 落进 CookieManager；拿到即结束",
+      "category": "工具",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckWebLogin",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 3734,
+      "sha256": "67baf4677adca788bde7912ed05e233f41630f2a5261c2e217273d6d3e79a576",
+      "file": "jd_weblogin.js"
+    },
+    {
+      "id": "jd_ckdump",
+      "name": "网页Cookie导出（含 thor）",
+      "desc": "把京东 WebView 里那份 {@code .jd.com} 网页 Cookie 原样打进日志，供本机导出",
+      "category": "工具",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckCkDump",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 2652,
+      "sha256": "88498dbcfe2cea76661271daf57a842ec6c513732c6066dfbe6acc5019794cb6",
+      "file": "jd_ckdump.js"
+    },
+    {
+      "id": "jd_diag_lqzx",
+      "name": "领券中心诊断",
+      "desc": "诊断探针：把页面里真实的京东请求参数 dump 出来",
+      "category": "工具",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/VAjs3vpayA513UwxL5XC4eGBXqY/index.html?babelChannel=ttt21",
+      "match": "VAjs3vpayA513UwxL5XC4eGBXqY",
+      "tokens": [
+        "__jdckDiag",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 2141,
+      "sha256": "6b7685c799c823f5ee3a8e4bcd76e4e97c3b7674b130e9bfd9312f5ad204c785",
+      "file": "jd_diag_lqzx.js"
+    }
+  ]
+}
