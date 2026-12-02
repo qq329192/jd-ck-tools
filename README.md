@@ -5,7 +5,7 @@
 **三个配套的京东 Cookie 工具 · 一站式 `提取 ▸ 校验 ▸ 上传青龙`**
 
 [![Releases](https://img.shields.io/badge/下载-Releases-2ea44f?logo=github&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases)
-[![豆豆管家](https://img.shields.io/badge/豆豆管家-v1.54.0-0df250?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.54.0)
+[![豆豆管家](https://img.shields.io/badge/豆豆管家-v1.57.0-0df250?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.57.0)
 [![JdCkCapture](https://img.shields.io/badge/JdCkCapture-v1.10.2-29b9d6?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/capture-v1.10.2)
 [![JdQlPush](https://img.shields.io/badge/JdQlPush-v1.0.0-ffbd2e?labelColor=0d1420&style=flat-square)](https://github.com/qq329192/jd-ck-tools/releases/tag/push-v1.0.0)
 [![License](https://img.shields.io/badge/用途-学习交流-e1251b?labelColor=0d1420&style=flat-square)](#️-重要提醒)
@@ -18,7 +18,7 @@
 
 | App | 应用名 | Tag 前缀 | 说明 |
 |---|---|---|---|
-| **JdCookieLsp** | 豆豆管家 | `lsp-v*` | LSPosed 插件。注入京东进程直接读取 CookieStore（支持 root LSPosed 与 LSPatch 无 root 双框架），支持多账号。v1.33 起内置**脚本仓库**（20+ 京东活动脚本，云端一键更新）、**日志折叠与一键分享反馈**、**测试版通道自选**。v1.35+ 新增：**呆呆面板支持**、**设备指纹全自动采集**（UA/uuid/eid/wg-sdk-token 自动抓、随账号写面板 cache/accounts，失效自动换新）、**桌面小组件**（磨砂透明卡、京东头像、今日获取京豆、↻ 手动刷新、单号/汇总双模式）、**多账号管理页**。 |
+| **JdCookieLsp** | 豆豆管家 | `lsp-v*` | LSPosed 插件。注入京东进程直接读取 CookieStore（支持 root LSPosed 与 LSPatch 无 root 双框架），支持多账号。v1.33 起内置**脚本仓库**（20+ 京东活动脚本，云端一键更新）、**日志折叠与一键分享反馈**、**测试版通道自选**。v1.35+ 新增：**呆呆面板支持**、**设备指纹全自动采集**（UA/uuid/eid/wg-sdk-token 自动抓、随账号写面板 cache/accounts，失效自动换新）、**桌面小组件**（磨砂透明卡、京东头像、今日获取京豆、↻ 手动刷新、单号/汇总双模式）、**多账号管理页**。v1.57 起脚本改为**在线加密仓库**：`scripts/` 目录下全是 AES-256-GCM 密文（`.jds`），App 内「脚本仓库」按分类挑选下载、只存密文不落地明文，内置脚本同样以密文形式编译进包。 |
 | **JdCkCapture** | JD CK 抓取器 | `capture-v*` | VPN 抓取器。基于 hev-socks5-tunnel + 本地 CA 解密京东流量，自动从 WebView 请求中提取 `pt_key`/`pt_pin` 并写入青龙面板，也可一键复制。**不需要 root**。 |
 | **JdQlPush** | 青龙推送器 | `push-v*` | 手动提交/校验 CK 并推送到青龙面板，含失效检测。 |
 
@@ -28,7 +28,7 @@
 
 | App | 最新版本 | 发布日期 | Tag |
 |---|---|---|---|
-| 豆豆管家 | **v1.54.0** | 2026-12-01 | [`lsp-v1.54.0`](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.54.0) |
+| 豆豆管家 | **v1.57.0** | 2026-12-02 | [`lsp-v1.57.0`](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.57.0) |
 | JdCkCapture | v1.10.2 | 2026-10-26 | [`capture-v1.10.2`](https://github.com/qq329192/jd-ck-tools/releases/tag/capture-v1.10.2) |
 | JdQlPush | v1.0.0 | 2026-10-26 | [`push-v1.0.0`](https://github.com/qq329192/jd-ck-tools/releases/tag/push-v1.0.0) |
 
@@ -46,6 +46,27 @@
 
 > [!NOTE]
 > 本仓库只放**编译好的 APK 与面板侧脚本**，不含 App 源码。
+
+### 🔐 脚本仓库（`scripts/`）
+
+`scripts/` 下是豆豆管家「脚本仓库」的数据源，**全部是密文**：
+
+```
+scripts/index.json        索引（含每条的明文 sha256 + 密文 sha256 + 字节数）
+scripts/<id>.jds          AES-256-GCM 密文脚本，每脚本独立密钥
+```
+
+App 内下载后**原样**投放到宿主目录，由模块在内存里解密执行，磁盘上从不出现明文 `.js`。
+所以在这里点开 `.jds` 只能看到二进制——这是设计如此，不是文件坏了。
+
+索引地址（App 内置，多线路自动回退）：
+
+```
+https://cdn.jsdelivr.net/gh/qq329192/jd-ck-tools@main/scripts/index.json
+```
+
+> jsDelivr 对 `@main` 有 12 小时边缘缓存：刚更新完想立刻看到新版，用 commit sha 取，
+> 或等缓存过期。App 里点「刷新」会自动带时间戳绕开它。
 
 ## 🔄 自动更新
 
