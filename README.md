@@ -18,7 +18,7 @@
 
 | App | 应用名 | Tag 前缀 | 说明 |
 |---|---|---|---|
-| **JdCookieLsp** | 豆豆管家 | `lsp-v*` | LSPosed 插件。注入京东进程直接读取 CookieStore（支持 root LSPosed 与 LSPatch 无 root 双框架），支持多账号。v1.33 起内置**脚本仓库**（20+ 京东活动脚本，云端一键更新）、**日志折叠与一键分享反馈**、**测试版通道自选**。v1.35+ 新增：**呆呆面板支持**、**设备指纹全自动采集**（UA/uuid/eid/wg-sdk-token 自动抓、随账号写面板 cache/accounts，失效自动换新）、**桌面小组件**（磨砂透明卡、京东头像、今日获取京豆、↻ 手动刷新、单号/汇总双模式）、**多账号管理页**。v1.57 起脚本改为**在线加密仓库**：`scripts/` 目录下全是 AES-256-GCM 密文（`.jds`），App 内「脚本仓库」按分类挑选下载、只存密文不落地明文，内置脚本同样以密文形式编译进包。 |
+| **JdCookieLsp** | 豆豆管家 | `lsp-v*` | LSPosed 插件。注入京东进程读取 CookieStore（root LSPosed 与无 root LSPatch 双框架），支持多账号、桌面小组件、设备指纹自动采集、呆呆面板与青龙、CK 失效自愈与掉登录恢复。v1.57 起脚本改为在线加密仓库（`.jds` 密文），App 内按分类下载，磁盘不落地明文。 |
 | **JdCkCapture** | JD CK 抓取器 | `capture-v*` | VPN 抓取器。基于 hev-socks5-tunnel + 本地 CA 解密京东流量，自动从 WebView 请求中提取 `pt_key`/`pt_pin` 并写入青龙面板，也可一键复制。**不需要 root**。 |
 | **JdQlPush** | 青龙推送器 | `push-v*` | 手动提交/校验 CK 并推送到青龙面板，含失效检测。 |
 
@@ -65,8 +65,7 @@ App 内下载后**原样**投放到宿主目录，由模块在内存里解密执
 https://cdn.jsdelivr.net/gh/qq329192/jd-ck-tools@main/scripts/index.json
 ```
 
-> jsDelivr 对 `@main` 有 12 小时边缘缓存：刚更新完想立刻看到新版，用 commit sha 取，
-> 或等缓存过期。App 里点「刷新」会自动带时间戳绕开它。
+> 刚发布完想立刻拿到新版，在 App 里点「刷新」即可（自动取最新一次提交）。
 
 ## 🔄 自动更新
 
@@ -99,8 +98,8 @@ notify  → 弹窗「发现新版本」→ APK 直链
 - **H5 登录提取（App CK）**（免 root）：内置 WebView 走 `appid=100` 登录，拿 `app_open…` 开头的 **App CK（pt_key/pt_pin）**，写 `JD_COOKIE`，通用
 - **网页版 CK 提取（网页 CK）**（免 root）：电脑版扫码登录 www.jd.com 拿 **thor**，写 `WEBJD_COOKIE`，仅「网页签到中心」用。两套登录态互不认，别混用。v1.40.1 修复网页 CK 混入 pt_key 导致的「活动火爆」
 - **面板提示**（v1.39.8+）：所有"写入青龙"文案改为按实际配置动态显示「呆呆面板/青龙」，配呆呆不再误显示青龙
-- **CK 失效自愈（v1.42.7）**：面板把账号判失效后，模块的常驻巡检会在 5 分钟内发现，用 root `am start` 把京东真正拉到前台触发同步；票还有效就直接覆盖推送，票死了先**强制换票**再推，面板自动改回启用——实测恢复全过程 17 秒。拉起顺序是「先 root 拉起、失败才退闹钟」，因为 ColorOS 会静默丢弃跨包后台启动。无 root 时只记日志提示
-- **App 掉登录无感恢复（v1.43~1.54）**：面板 CK 失效 + 京东 App 掉登录时自动按三级瀑布恢复——①本地快照写入 `pin+A2` ②面板 `JD_WSCK` 的 A2 回灌 ③运营商本机号一键登录。第三级不再是模拟点击：直接反射调用京东自己的按钮处理函数 `J3()`，协议勾选框用 `setChecked(true)` 直接勾上（`UnCheckBox extends CheckBox`），**全程没有一行 adb 触摸注入**。锁屏下也能跑：给登录页加 `setShowWhenLocked` + `setTurnScreenOn`，实测 18 秒内挂载成功并完成取号。新增主动预取号 `il.h.q()`，解决「登录页只显示微信登录、看不到本机号码一键登录」的问题（根因是 `ONEKEY_LOGIN_PHONENUMBER` 为空导致 `il.h.i()` 恒 false）
+- **CK 失效自愈**：面板把账号判失效后，模块 5 分钟内自动拉起京东重新同步；票已死则先换票再推，面板自动改回启用。无 root 只记日志提示
+- **App 掉登录无感恢复**：京东掉登录时自动三级恢复——本地快照 → 面板 `JD_WSCK` 的 A2 回灌 → 本机号一键登录，锁屏状态下同样可用
 - **调试广播（v1.54）**：`TEST_ONEKEY` / `TEST_PREGET` / `TEST_AGREE` / `TEST_AGREE_ON` / `TEST_LOGINPAGE` / `TEST_HEADLESS` / `TEST_HEAL`（暂停自愈做端到端验证），详见 Release 说明
 
 </details>
