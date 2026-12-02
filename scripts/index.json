@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T11:36:11+08:00",
+  "updatedAt": "2026-12-02T11:37:26+08:00",
   "minAppVersion": "1.55.0",
-  "count": 34,
+  "count": 35,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -456,6 +456,28 @@
       "cipherBytes": 13502,
       "cipherSha256": "a05dd75d115457fc701dd2a3d062b62265e88b9c9db2c6313fa20701c3adb058",
       "file": "jd_zjd.jds"
+    },
+    {
+      "id": "jd_wmjq",
+      "name": "外卖抢金券",
+      "desc": "外卖抢金券：只做京豆任务（签到 + 图标是京豆的浏览）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/2BGmkjr2mbi81R4ozsAR1ragZcyh/index.html?babelChannel=ttt130",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckWmjq",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 10966,
+      "sha256": "1aef8e230cacc015753b0d4434c2866dd5116ed2dbaef8e11902825b45ce2f80",
+      "enc": 1,
+      "cipherBytes": 10999,
+      "cipherSha256": "395b0ab79c238a7d2e5ac84848ec5bd249f1f19e88ca01951fd4588a26588a1f",
+      "file": "jd_wmjq.jds"
     },
     {
       "id": "jd_lsxd",
