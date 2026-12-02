@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T11:33:31+08:00",
+  "updatedAt": "2026-12-02T11:36:11+08:00",
   "minAppVersion": "1.55.0",
-  "count": 32,
+  "count": 34,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -348,6 +348,28 @@
       "file": "jd_ttgjd.jds"
     },
     {
+      "id": "jd_cply",
+      "name": "测评乐园",
+      "desc": "测评乐园：浏览测评换抽奖次数，再把次数抽完",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/2rTarwbMs2GUA6fQTo6ZSqqUumPv/index.html",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckCply",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 17544,
+      "sha256": "aa3cec64f345c24763e56ca2800b7d8ea54207b51f33eb89d108ea9193fc49ae",
+      "enc": 1,
+      "cipherBytes": 17577,
+      "cipherSha256": "cfe8b251206d2d43a09e77caeeec09ac3aa570682a74ec32540e53ddf0cc8c51",
+      "file": "jd_cply.jds"
+    },
+    {
       "id": "jd_nfl",
       "name": "幸运转盘",
       "desc": "东东农场「幸运转盘」：纯接口版（apTaskList → apStartTaskTime → apDoLimitTimeTask → weGameLottery）",
@@ -390,6 +412,28 @@
       "cipherBytes": 16984,
       "cipherSha256": "73ab0e6c1406d5042233e243ef970af8de61adae295a14ce3ffa47e1ee8f17c8",
       "file": "jd_klhb.jds"
+    },
+    {
+      "id": "jd_jdzjb",
+      "name": "家电赚金币",
+      "desc": "家电赚金币：签到、浏览/关注/加购任务、金币兑换京豆、抓抓机抽奖",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3mknCJXM9fpJGueqd7BDdknZgFpt/index.html?babelChannel=ttt2",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckJdzjb",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 16107,
+      "sha256": "b8db4b2397591dd181cb8591e042d7367ccaf7c386920ff4ea9815ce04d2a60e",
+      "enc": 1,
+      "cipherBytes": 16140,
+      "cipherSha256": "caa19a6a8dac595aa3f4e42c13a282750917dd768500a4007439993352fd7d35",
+      "file": "jd_jdzjb.jds"
     },
     {
       "id": "jd_zjd",
