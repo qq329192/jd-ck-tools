@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-01T16:14:30+08:00",
+  "updatedAt": "2026-12-02T08:40:16+08:00",
   "minAppVersion": "1.55.0",
-  "count": 25,
+  "count": 26,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -368,6 +368,28 @@
       "cipherBytes": 21211,
       "cipherSha256": "481c46202d89664e8adccb541af9bfcf23dbf1247d18ef6fc5f55167dd99ca37",
       "file": "jd_wyqdzx.jds"
+    },
+    {
+      "id": "jd_jdms",
+      "name": "京东秒杀",
+      "desc": "京东秒杀频道：首页进入上报 + 频道签到领京豆（findBeanSceneNew / bff_rightsCenter_interaction）",
+      "category": "签到领豆",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/Md9FMi1pJXg2q7qc8CmE9FNYDS4/index.html?babelChannel=ttt1&actSecTraffic=1&visitScene=msxunbao",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckJdms",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 12437,
+      "sha256": "61f5974ef97db8b78388e5c54aa7741eec2bc5d8bf8f9a6d59b4177df3d68b22",
+      "enc": 1,
+      "cipherBytes": 12470,
+      "cipherSha256": "309740c2722f5124422d10cc3c3c3145abab33c5f0f56fc7fc8d62b62f7e161f",
+      "file": "jd_jdms.jds"
     },
     {
       "id": "jd_qzqd",
