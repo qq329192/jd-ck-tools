@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T08:40:16+08:00",
+  "updatedAt": "2026-12-02T08:46:19+08:00",
   "minAppVersion": "1.55.0",
-  "count": 26,
+  "count": 28,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -214,6 +214,50 @@
       "cipherBytes": 18865,
       "cipherSha256": "b5751a7f1b08d5149fb448dfcf06cdb4892654efb1563059a52aaf1da461a481",
       "file": "jd_jyzs.jds"
+    },
+    {
+      "id": "jd_jjg",
+      "name": "家居馆",
+      "desc": "家居馆：签到领豆 + 浏览会场任务领豆（jxzy_active_* 五接口）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/2H8G6a7JecjqHH3t1ZWSoJjptziP/index.html?mTabId=2H8G6a7JecjqHH3t1ZWSoJjptziP&babelChannel=ttt327",
+      "match": "2H8G6a7JecjqHH3t1ZWSoJjptziP",
+      "tokens": [
+        "__jdckJjg",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18590,
+      "sha256": "522d910d1408e3f2a43276cc85f5c821898adbde43aa0be44f29f1a311cf2003",
+      "enc": 1,
+      "cipherBytes": 18623,
+      "cipherSha256": "64f8be8080106466754c2ea51a91688e957e238d7582380334564d536222fe86",
+      "file": "jd_jjg.jds"
+    },
+    {
+      "id": "jd_ppes",
+      "name": "拍拍二手自营",
+      "desc": "拍拍二手自营：签到领豆 + 浏览会场任务领豆（jxzy_active_* 五接口）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/DPU14NfrUiXinFUp712mWkc1ZLe/index.html?mTabId=DPU14NfrUiXinFUp712mWkc1ZLe&embedMTab=1",
+      "match": "DPU14NfrUiXinFUp712mWkc1ZLe",
+      "tokens": [
+        "__jdckPpes",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18478,
+      "sha256": "08bb5fd2ef01556e5473674aaea711e13b6727edae2568ef97905dfcc7b593cc",
+      "enc": 1,
+      "cipherBytes": 18511,
+      "cipherSha256": "166d0166a068895bbcf1ef4dde23746715eeb7b7b4494796792949c5e3094e7a",
+      "file": "jd_ppes.jds"
     },
     {
       "id": "jd_sjds",
