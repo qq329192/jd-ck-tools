@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T11:37:26+08:00",
+  "updatedAt": "2026-12-02T11:38:48+08:00",
   "minAppVersion": "1.55.0",
-  "count": 35,
+  "count": 36,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -258,6 +258,28 @@
       "cipherBytes": 18865,
       "cipherSha256": "b5751a7f1b08d5149fb448dfcf06cdb4892654efb1563059a52aaf1da461a481",
       "file": "jd_jyzs.jds"
+    },
+    {
+      "id": "jd_aizb",
+      "name": "AI装备",
+      "desc": "AI装备：会场任务换抽奖次数，再用 inviteFission 抽完",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3skw64E2o8zoGcqm41gsewXHgdvR/index.html?babelChannel=ttt51",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckAizb",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18813,
+      "sha256": "b2b763c55828b93affdc8ea303d78a57b537cd3335ad7d1ddb7bec6d651086c1",
+      "enc": 1,
+      "cipherBytes": 18846,
+      "cipherSha256": "dbb08641d615c67d33988b374c7e60851e720eda3cfd5f9346a77c1edd4d1c64",
+      "file": "jd_aizb.jds"
     },
     {
       "id": "jd_jjg",
