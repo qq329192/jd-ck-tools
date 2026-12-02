@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T11:22:50+08:00",
+  "updatedAt": "2026-12-02T11:33:31+08:00",
   "minAppVersion": "1.55.0",
-  "count": 31,
+  "count": 32,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -17,6 +17,28 @@
     "其它"
   ],
   "scripts": [
+    {
+      "id": "jd_jdtjnc",
+      "name": "京东特价农场",
+      "desc": "京东特价农场：签到、浇水、做浏览任务、领取水滴奖励",
+      "category": "农场种植",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3ZGKHnzhEjaaYKd4Fdj5Uq8nDD1g/index.html",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckJdtjnc",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 65259,
+      "sha256": "e0518a519554dc15868207dee01988abaa4f17e75e620052e45b1ab08b95f5d7",
+      "enc": 1,
+      "cipherBytes": 65292,
+      "cipherSha256": "47034cc0b14cc330b24d68df9918bffdfc1cad6f53afa016998500b8685b60fd",
+      "file": "jd_jdtjnc.jds"
+    },
     {
       "id": "jd_farm",
       "name": "东东农场",
