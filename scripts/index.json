@@ -2,7 +2,7 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T10:34:53+08:00",
+  "updatedAt": "2026-12-02T10:54:14+08:00",
   "minAppVersion": "1.55.0",
   "count": 31,
   "categories": [
@@ -399,18 +399,18 @@
       "engine": "webview",
       "risky": false,
       "url": "https://pro.m.jd.com/mall/active/4E1fFrgX1eGtWTc5KBNFzXMrh6xn/index.html?babelChannel=ttt109",
-      "match": "pro.m.jd.com",
+      "match": "pro.m.jd.com,h5static.m.jd.com,h5.m.jd.com",
       "tokens": [
         "__jdckLsxd",
         "JdckBg.log"
       ],
       "order": "",
       "version": 1,
-      "bytes": 33479,
-      "sha256": "521b3eceed580d1d33eaf752af4e84295c2e0460e787ec09ab3e6bcf95a880f4",
+      "bytes": 36220,
+      "sha256": "4c661f2efdc378e6778368dcd4e26be6ad1c49d004177a04362a0584866c4145",
       "enc": 1,
-      "cipherBytes": 33512,
-      "cipherSha256": "e0001be1b43a0d70bdfc1a2c1b27e90371191d829be6adea23bdf3bc27d9f34e",
+      "cipherBytes": 36253,
+      "cipherSha256": "95c0b92cf834e049cedb4926ee5a08bda64a03cef57e0c2491a6e890c7da6ec9",
       "file": "jd_lsxd.jds"
     },
     {
