@@ -2,7 +2,7 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T09:03:31+08:00",
+  "updatedAt": "2026-12-02T09:08:27+08:00",
   "minAppVersion": "1.55.0",
   "count": 28,
   "categories": [
@@ -428,11 +428,11 @@
       ],
       "order": "",
       "version": 1,
-      "bytes": 13184,
-      "sha256": "257c49da878afb5ca4e4163fb6efd4e2c0a25a4c6cc3cccc1593e629143b0578",
+      "bytes": 13200,
+      "sha256": "f3f84bfbd8fb1dfcb5f617731b90526f93b81adc0f3b6493c2ad56d0e398e566",
       "enc": 1,
-      "cipherBytes": 13217,
-      "cipherSha256": "f9f696b3db398d4c8ba4eeb0bb2c4ac349be26f5aaece83344cb2114a2a868a0",
+      "cipherBytes": 13233,
+      "cipherSha256": "b99f47683e663b0aed5a7d4dd916bf17e14c90e1d3b2404d51cdea7c89adfe19",
       "file": "jd_jdms.jds"
     },
     {
