@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T11:52:18+08:00",
+  "updatedAt": "2026-12-02T11:55:03+08:00",
   "minAppVersion": "1.55.0",
-  "count": 40,
+  "count": 42,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -148,6 +148,28 @@
       "cipherBytes": 33207,
       "cipherSha256": "6d7af5c4d1030f802a08b05d2392750c1ae3199caa2247bfc3be488da9edddd1",
       "file": "jd_egg.jds"
+    },
+    {
+      "id": "jd_hlxyj",
+      "name": "好礼许愿机",
+      "desc": "好礼许愿机：频道签到 + 浏览任务换许愿次数 + 许愿",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/2RJ7ot8kUkU5iciABi62Ds7TZ1Ks/index.html?babelChannel=ttt17",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckHlxyj",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 23507,
+      "sha256": "eb692101bc55da914d735ff5ac998aaec8801ab4ded482cecd74b3aed1020413",
+      "enc": 1,
+      "cipherBytes": 23540,
+      "cipherSha256": "d54a706da6d7a0bfce85c7ecde3d9371b00f1873eaad6980ffb7d1d991afff3d",
+      "file": "jd_hlxyj.jds"
     },
     {
       "id": "jd_sjq",
@@ -456,6 +478,28 @@
       "cipherBytes": 18095,
       "cipherSha256": "1e317e72ececf9f5dee4a6c69627ed5d94ef82cb5a8123e7ec9c73997b320885",
       "file": "jd_ttgjd.jds"
+    },
+    {
+      "id": "jd_xqmh",
+      "name": "新奇盲盒",
+      "desc": "新奇盲盒：频道签到 + 访问/关注/浏览任务领京豆",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/4Va8jNzzHPqgTUhxwiTn9PHyVZCB/index.html",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckXqmh",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 17999,
+      "sha256": "33ee7e7b01fb6112e98f48571ec78fcb69b3279b0b00f64ef24200f55f253797",
+      "enc": 1,
+      "cipherBytes": 18032,
+      "cipherSha256": "1ee4e891633fbd92ee129a205a4771f8cbc3cde1e61456d9b8e2c57dfbb3ab53",
+      "file": "jd_xqmh.jds"
     },
     {
       "id": "jd_cply",
