@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T11:38:48+08:00",
+  "updatedAt": "2026-12-02T11:52:18+08:00",
   "minAppVersion": "1.55.0",
-  "count": 36,
+  "count": 40,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -172,6 +172,28 @@
       "file": "jd_sjq.jds"
     },
     {
+      "id": "jd_yhfg",
+      "name": "月黑风高",
+      "desc": "月黑风高：签到 + 首页访问 + 多会场浏览换次数，再开月光宝盒",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3MwGoRXcgfa3yFYKujMC2AsjmB3h/index.html?babelChannel=ttt1",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckYhfg",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 19564,
+      "sha256": "2d9e97e55c5b67c0fa1cd83b137dcec4d7c85ac46409d581999b7afa1ca7a386",
+      "enc": 1,
+      "cipherBytes": 19597,
+      "cipherSha256": "4819bf29b1d5489ae506589c90e6fd938fc2bd8d7769e037342d83e2c57e0e85",
+      "file": "jd_yhfg.jds"
+    },
+    {
       "id": "jd_jdtj",
       "name": "京东特价",
       "desc": "京东特价：签到、首页访问、小组件、浏览会场任务领豆",
@@ -192,6 +214,28 @@
       "cipherBytes": 19541,
       "cipherSha256": "df21ca569401a7e409d962660f68a0491502388b45182fb408e95b593d80a101",
       "file": "jd_jdtj.jds"
+    },
+    {
+      "id": "jd_cjyhl",
+      "name": "抽奖赢好礼",
+      "desc": "抽奖赢好礼：先抽已有次数，再做会场任务换次数，继续抽",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3rCAkWwuxMbX5ptVJr6bKTq8j6bn/index.html",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckCjyhl",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 19137,
+      "sha256": "5d464981dee964f6edca2587732abc8b0aa21b42a48296b363e573f0295700d3",
+      "enc": 1,
+      "cipherBytes": 19170,
+      "cipherSha256": "947ee42f939b3de2849c4015fad92d2e0285da73fb8958ac034906d0616d623f",
+      "file": "jd_cjyhl.jds"
     },
     {
       "id": "jd_jdjx",
@@ -282,6 +326,28 @@
       "file": "jd_aizb.jds"
     },
     {
+      "id": "jd_qqg",
+      "name": "全球购",
+      "desc": "全球购：京豆签到 + 计时浏览换抽奖次数 + 抽奖",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3kJySXAsWt6yaACgabnBPAMwde2K/index.html",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckQqg",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18739,
+      "sha256": "fab456507c2e4b6b909dd4d58ed14d1fd22850fbfeedf20063697fd489194113",
+      "enc": 1,
+      "cipherBytes": 18772,
+      "cipherSha256": "2e1a0ebf182d41689c5a127e412d6647e38bdc373a130c7ad0305897b08479c9",
+      "file": "jd_qqg.jds"
+    },
+    {
       "id": "jd_jjg",
       "name": "家居馆",
       "desc": "家居馆：签到领豆 + 浏览会场任务领豆（jxzy_active_* 五接口）",
@@ -302,6 +368,28 @@
       "cipherBytes": 18623,
       "cipherSha256": "64f8be8080106466754c2ea51a91688e957e238d7582380334564d536222fe86",
       "file": "jd_jjg.jds"
+    },
+    {
+      "id": "jd_lxp",
+      "name": "礼享派抽奖",
+      "desc": "礼享派抽奖：先抽已有次数，再做会场任务换次数，继续抽",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://h5static.m.jd.com/mall/active/oh4A6qWT8xf4JaBPESUR7TJAMWJ/index.html?redirectCode=111&babelChannel=ttt252",
+      "match": "h5static.m.jd.com,pro.m.jd.com,h5.m.jd.com",
+      "tokens": [
+        "__jdckLxp",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 18545,
+      "sha256": "1386f27b254c2746ea5f7d74b2e42f62cacfa1f319770b23cbd0ebdd4273b8a6",
+      "enc": 1,
+      "cipherBytes": 18578,
+      "cipherSha256": "1abe7ba485bfb0649401e400d154ee97a55899a1eb16d763ab2e7fd8e887cafc",
+      "file": "jd_lxp.jds"
     },
     {
       "id": "jd_ppes",
