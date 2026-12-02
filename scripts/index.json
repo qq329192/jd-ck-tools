@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T09:08:27+08:00",
+  "updatedAt": "2026-12-02T10:34:53+08:00",
   "minAppVersion": "1.55.0",
-  "count": 28,
+  "count": 31,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -82,6 +82,28 @@
       "cipherBytes": 17638,
       "cipherSha256": "39f56aba07581608a57c3352b5c1b69c62a697de563f22cf1ec98980da0339ea",
       "file": "jd_plantbean.jds"
+    },
+    {
+      "id": "jd_jdpm",
+      "name": "京豆拍卖",
+      "desc": "京豆拍卖【已停用：账号被限】面板连续 6 天 + 手机端同为「当前参与人数过多」，默认直接跳过",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3xVB23LvQ7W5hEQVeMKbuu53wLn/index.html?hideNavi=1&babelChannel=ttt1",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckJdpm",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 2,
+      "bytes": 35264,
+      "sha256": "59f9f0ebf205eb6dafe7c0caae1b469e65341091dee7699bbf0599c8295f180e",
+      "enc": 1,
+      "cipherBytes": 35297,
+      "cipherSha256": "beee8a6a9375b51d7b82e9800c0c0933914ede4382eb24e74e415f0839e731b1",
+      "file": "jd_jdpm.jds"
     },
     {
       "id": "jd_egg",
@@ -370,6 +392,28 @@
       "file": "jd_zjd.jds"
     },
     {
+      "id": "jd_lsxd",
+      "name": "零散小豆",
+      "desc": "零散小豆：京豆频道点商品 + 厨房用品签到 + PLUS 天天盲盒 + 京豆商城刮卡",
+      "category": "签到领豆",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/4E1fFrgX1eGtWTc5KBNFzXMrh6xn/index.html?babelChannel=ttt109",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckLsxd",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 33479,
+      "sha256": "521b3eceed580d1d33eaf752af4e84295c2e0460e787ec09ab3e6bcf95a880f4",
+      "enc": 1,
+      "cipherBytes": 33512,
+      "cipherSha256": "e0001be1b43a0d70bdfc1a2c1b27e90371191d829be6adea23bdf3bc27d9f34e",
+      "file": "jd_lsxd.jds"
+    },
+    {
       "id": "jd_qyzxld",
       "name": "权益中心领豆",
       "desc": "京喜权益中心首访激励 + 排行榜首页进入领豆",
@@ -500,6 +544,28 @@
       "cipherBytes": 15439,
       "cipherSha256": "7559a4b5484bf1b83364c761811255819c967e0abe06c8ccbbba78364a39aadd",
       "file": "jd_lqzx.jds"
+    },
+    {
+      "id": "jd_jrby",
+      "name": "京融捕鱼",
+      "desc": "京融捕鱼：七日签到 + 每日任务领奖 + 活跃度领奖 + 助力（游戏打鱼本版不做）",
+      "category": "金融",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://u.jr.jd.com/uc-fe-wxgrowing/catch-fish/index/?jdjrOrientation=landscape&jrcontainer=h5&jrlogin=true&channel=table",
+      "match": "jr.jd.com",
+      "tokens": [
+        "__jdckJrby",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 20624,
+      "sha256": "1886b8bef103f102f2b36670d3feea219801b289548331a4e7037152c955f0aa",
+      "enc": 1,
+      "cipherBytes": 20657,
+      "cipherSha256": "53bbdd3f4b4b93ed58b63b78d57cf961a91d6a0a1e2d0fbf19a52fe7d30b5805",
+      "file": "jd_jrby.jds"
     },
     {
       "id": "jd_jrtz",
