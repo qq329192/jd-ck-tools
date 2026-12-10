@@ -447,19 +447,23 @@ def patch_one(payload, rules, label):
 
 def main():
     ok = True
+    # 上游 2026-12-09 起 query_nickname 改用 plogin islogin，失效判定只认 islogin!=1，
+    # disable_expired_account 也原生只认 retcode=1001，ck-soft/nickname 两条退役。
+    # 但读库仍会偶发锁（面板同时在写），保留 ck-retry：重试 3 次并打印真实错误。
     try:
+        ac_text = decrypt(KEY, open(PAYLOAD, "rb").read()).decode("utf-8")
+        if "plogin.m.jd.com/cgi-bin/ml/islogin" in ac_text:
+            print("account_common 上游已原生支持 islogin 校验，ck-soft/nickname 退役")
+        else:
+            print("account_common 上游结构变了，需要人工核对")
+            ok = False
         patch_one(
             PAYLOAD,
-            [
-                (OLD_CONST, NEW_CONST, MARK_CONST, "/const"),
-                (OLD_ENTRIES, NEW_ENTRIES, MARK_ENTRIES, "/entries"),
-                (OLD_NICK, NEW_NICK, MARK_NICK, "/nickname"),
-                (OLD_CHECK, NEW_CHECK, MARK_CHECK, "/check_login"),
-            ],
+            [(OLD_ENTRIES, NEW_ENTRIES, MARK_ENTRIES, "/entries")],
             "account_common",
         )
-    except (RuntimeError, SyntaxError) as exc:
-        print(str(exc))
+    except (OSError, RuntimeError, SyntaxError, UnicodeDecodeError) as exc:
+        print("account_common 异常: %s" % exc)
         ok = False
 
     try:
@@ -490,6 +494,26 @@ def main():
         )
     except (RuntimeError, SyntaxError) as exc:
         print(str(exc))
+        ok = False
+
+    # 农场水滴雨软失败：订阅拉库会整份覆盖 _payload，这里每次兜底重打
+    try:
+        import subprocess
+
+        farm = subprocess.run(
+            [sys.executable, os.path.join(REPO, "fix_rain_v3.py")],
+            capture_output=True,
+            text=True,
+            timeout=180,
+        )
+        for line in (farm.stdout or "").strip().splitlines():
+            if line.strip():
+                print(line.strip())
+        if farm.returncode != 0:
+            print("农场补丁失败: %s" % (farm.stderr or "").strip()[-200:])
+            ok = False
+    except Exception as exc:  # noqa: BLE001
+        print("农场补丁异常: %s" % exc)
         ok = False
 
     # 全量校验：所有 payload 都能正常解密
