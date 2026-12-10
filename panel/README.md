@@ -133,12 +133,12 @@ cp _maint_patch_guard.py /app/Dumb-Panel/scripts/
 
 # 3. 手动跑一次，确认打上了
 cd /app/Dumb-Panel/scripts/addasx233_JDOOOK
-/opt/daidai-python/3.12/bin/python jdook_patch.py
+/app/Dumb-Panel/deps/python/3.12/bin/python jdook_patch.py
 # 期望输出：[account_common/entries] 已打入 ... 密文校验通过 80/80
 ```
 
-> 容器里跑任务要带 `PYTHONPATH=/app/Dumb-Panel/deps/python/3.12/lib/python3.12/site-packages`；
-> `/app/Dumb-Panel/deps/python/3.12/bin/python` 这个路径**不存在**，别照抄旧文档。
+> 容器里的解释器是 `/app/Dumb-Panel/deps/python/3.12/bin/python`（实测可用，无需额外 PYTHONPATH）；
+> 宿主的 `/www/dk_project/...` 在容器内不存在，脚本里一律不要写死。
 
 然后在面板「任务管理」按 `task300.json` 建任务：
 
