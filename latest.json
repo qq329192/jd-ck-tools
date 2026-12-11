@@ -1,6 +1,6 @@
 {
-  "v": "1.68.2",
-  "c": 140,
-  "note": "新增手动检查更新入口（主页点版本号）+ 更新下载国内加速线路",
-  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.68.2"
+  "v": "1.68.3",
+  "c": 141,
+  "note": "修复小组件京豆/头像采集（京东写入位置无权限问题）",
+  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.68.3"
 }
