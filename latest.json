@@ -1,6 +1,6 @@
 {
-  "v": "1.68.0",
-  "c": 138,
-  "note": "小组件京豆显示修复（京东接口被封后改为京东App内自动采集）+ 新版本提示修复（国内可达线路）",
-  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.68.0"
+  "v": "1.68.1",
+  "c": 139,
+  "note": "应用内更新下载新增国内加速线路（更新弹窗可选线路，GitHub 原链打不开也能下载）",
+  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.68.1"
 }
