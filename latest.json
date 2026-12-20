@@ -1,6 +1,6 @@
 {
-  "v": "1.68.6",
-  "c": 144,
-  "note": "小组件京豆真实显示 + 更新下载国内加速线路 + 手动检查更新入口",
-  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.68.6"
+  "v": "1.69.2",
+  "c": 147,
+  "note": "网页 CK 自动续期默认开启，判活增加 club 二次探活避免 thor 失效假活",
+  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.2"
 }
