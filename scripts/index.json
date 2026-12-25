@@ -2,7 +2,7 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-25T22:06:31+08:00",
+  "updatedAt": "2026-12-25T22:29:07+08:00",
   "minAppVersion": "1.55.0",
   "count": 68,
   "categories": [
@@ -31,12 +31,12 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 3,
-      "bytes": 72537,
-      "sha256": "94afd5ec99311f328026dea7582bd112ab38a0f59947fb6810bfdc1a3dc5a2bf",
+      "version": 4,
+      "bytes": 73922,
+      "sha256": "b73a2176328a2d50e1d40220ff3c13b93b4d71f7eeeb7ac8991c8731f6d8fffe",
       "enc": 1,
-      "cipherBytes": 72570,
-      "cipherSha256": "72ef1d49d10530cbd8526e0ba17f25a981e7ad3f1a809bdd6f8a9c23964213ed",
+      "cipherBytes": 73955,
+      "cipherSha256": "407606e88801431a44ee35421c1b3c2d5c1307b1c1266ce27262aefdcfbad3b1",
       "file": "jd_farm.jds"
     },
     {
@@ -53,12 +53,12 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 2,
-      "bytes": 69811,
-      "sha256": "2e952b167bbbfee3eedd5b4ec343d82d88bb782182bcf4b41d57502881d256f6",
+      "version": 3,
+      "bytes": 71550,
+      "sha256": "badb7b672d782781096e853cf3e4d795741d2e31de623239c0fa912783035885",
       "enc": 1,
-      "cipherBytes": 69844,
-      "cipherSha256": "7d625033c65df80fa06c2ee330ea76b83b3514ac378e3b6858b271ec9197de87",
+      "cipherBytes": 71583,
+      "cipherSha256": "4d825fc7d3aec039ea3995bf6e3e79f2f4a5562ebb6964846c69d38dd71b1d44",
       "file": "jd_jdtjnc.jds"
     },
     {
