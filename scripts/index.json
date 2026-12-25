@@ -2,9 +2,9 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-02T11:55:03+08:00",
+  "updatedAt": "2026-12-25T20:44:37+08:00",
   "minAppVersion": "1.55.0",
-  "count": 42,
+  "count": 68,
   "categories": [
     "农场种植",
     "京豆任务",
@@ -36,7 +36,7 @@
       "sha256": "e0518a519554dc15868207dee01988abaa4f17e75e620052e45b1ab08b95f5d7",
       "enc": 1,
       "cipherBytes": 65292,
-      "cipherSha256": "47034cc0b14cc330b24d68df9918bffdfc1cad6f53afa016998500b8685b60fd",
+      "cipherSha256": "0d5dc1d4cf3fe8e4bac7ebaa8d1177dc2d0f265c09bf9fc3783659a94b9384d1",
       "file": "jd_jdtjnc.jds"
     },
     {
@@ -58,7 +58,7 @@
       "sha256": "44a951dfeb1a56ba79426e31b836d32601cc70ad95b51de088eddbaed3a4c190",
       "enc": 1,
       "cipherBytes": 64920,
-      "cipherSha256": "6db86e83e8c9402c9c7c45ec4c6c2e7df42156a7de0831de4febdc1f3e7b488e",
+      "cipherSha256": "38e486affed459ed8eaf02ae3d09f1642b834c92cb3d141afee0fe46fe87efc5",
       "file": "jd_farm.jds"
     },
     {
@@ -80,7 +80,7 @@
       "sha256": "c6d41469d02b9b6b118bcb8850151a2f4109513dd37a8f22450553dd65faed0a",
       "enc": 1,
       "cipherBytes": 18900,
-      "cipherSha256": "08dbac4b7320f63a4fb196ff79bb6c0926060df63011e93ec463fc41d6bae0e3",
+      "cipherSha256": "ccb8866c0569b99f03e3cd85b5d235ae3f7b3f855d81af8005f7250259081d14",
       "file": "jd_nczp.jds"
     },
     {
@@ -102,8 +102,30 @@
       "sha256": "4a5ff3101b45d46298169526084318089bf326a22529c7fb5f821cab1bf18ecb",
       "enc": 1,
       "cipherBytes": 17638,
-      "cipherSha256": "39f56aba07581608a57c3352b5c1b69c62a697de563f22cf1ec98980da0339ea",
+      "cipherSha256": "f434f980bf2527ad79f0170322083c7e3029d0b844ae86b61df125dc43a102ca",
       "file": "jd_plantbean.jds"
+    },
+    {
+      "id": "jd_shdt",
+      "name": "守护豆田",
+      "desc": "守护豆田：进豆田偷取/开宝箱/补保护罩/收取气泡（页面流程）",
+      "category": "农场种植",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/4Gck3RiwkxFEyA9ztVmQ2zwqjNRr/index.html",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckShdt",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8358,
+      "sha256": "d1f07e0d551f712b2be5b0cf1ce71401fdc0428e55fc1ac2c2898ee3b2678139",
+      "enc": 1,
+      "cipherBytes": 8391,
+      "cipherSha256": "87f87fb759d5dd2cb199707ab4e37a146d11104529064c2249afb4ee272e655a",
+      "file": "jd_shdt.jds"
     },
     {
       "id": "jd_jdpm",
@@ -124,7 +146,7 @@
       "sha256": "59f9f0ebf205eb6dafe7c0caae1b469e65341091dee7699bbf0599c8295f180e",
       "enc": 1,
       "cipherBytes": 35297,
-      "cipherSha256": "beee8a6a9375b51d7b82e9800c0c0933914ede4382eb24e74e415f0839e731b1",
+      "cipherSha256": "dbb909782e7885367dff83553789c5ca776595e81b2da78945c378061e0bfd6a",
       "file": "jd_jdpm.jds"
     },
     {
@@ -146,7 +168,7 @@
       "sha256": "539ac991c8015969f545ab7859e323b88c2b764c7a1177d6ca4ac8cb216f9d1c",
       "enc": 1,
       "cipherBytes": 33207,
-      "cipherSha256": "6d7af5c4d1030f802a08b05d2392750c1ae3199caa2247bfc3be488da9edddd1",
+      "cipherSha256": "286bb305c4e8fff2662e818d75f6a08c7ba1be050afc94aa07ead69ac46493fe",
       "file": "jd_egg.jds"
     },
     {
@@ -168,7 +190,7 @@
       "sha256": "eb692101bc55da914d735ff5ac998aaec8801ab4ded482cecd74b3aed1020413",
       "enc": 1,
       "cipherBytes": 23540,
-      "cipherSha256": "d54a706da6d7a0bfce85c7ecde3d9371b00f1873eaad6980ffb7d1d991afff3d",
+      "cipherSha256": "25d2433bf88432626afb64fda58ced2910441bcda0d54f3b6e7f86c3c0a214be",
       "file": "jd_hlxyj.jds"
     },
     {
@@ -190,7 +212,7 @@
       "sha256": "98893aed681ec9aa950601dbd2863cb1f17b49cce0bb718d13d5b6d4661b7133",
       "enc": 1,
       "cipherBytes": 20066,
-      "cipherSha256": "02f816cb7121f84e7e4823b4272083109653f188c2f42eff1fa09d367dd0ea1e",
+      "cipherSha256": "9e43d01a9fa867b3c9f1f1e5a4e6497c0f88e18e887e092a776faa0a519e6a24",
       "file": "jd_sjq.jds"
     },
     {
@@ -212,7 +234,7 @@
       "sha256": "2d9e97e55c5b67c0fa1cd83b137dcec4d7c85ac46409d581999b7afa1ca7a386",
       "enc": 1,
       "cipherBytes": 19597,
-      "cipherSha256": "4819bf29b1d5489ae506589c90e6fd938fc2bd8d7769e037342d83e2c57e0e85",
+      "cipherSha256": "ddd259ccb28dec8533d2d04e264d1d0b67771dba933624e90d4ba821d09d11ef",
       "file": "jd_yhfg.jds"
     },
     {
@@ -234,7 +256,7 @@
       "sha256": "a85f061947aadf55fb6a82ee4f1d446139ca7d4c0719961914f2f40372965f68",
       "enc": 1,
       "cipherBytes": 19541,
-      "cipherSha256": "df21ca569401a7e409d962660f68a0491502388b45182fb408e95b593d80a101",
+      "cipherSha256": "ba7db9e31ebe4c972dbeef8c8f4d5cddff6f1afcc42315aa7c52d584466d65c7",
       "file": "jd_jdtj.jds"
     },
     {
@@ -256,8 +278,30 @@
       "sha256": "5d464981dee964f6edca2587732abc8b0aa21b42a48296b363e573f0295700d3",
       "enc": 1,
       "cipherBytes": 19170,
-      "cipherSha256": "947ee42f939b3de2849c4015fad92d2e0285da73fb8958ac034906d0616d623f",
+      "cipherSha256": "9e5a7521d0322ef2500636cedff9ff92e4fb68675a531ce62f912ef85a172a50",
       "file": "jd_cjyhl.jds"
+    },
+    {
+      "id": "jd_zhf",
+      "name": "赚话费",
+      "desc": "签到 + 浏览任务领充值金（充值金不是京豆，只记账不记收益）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://prodev.m.jd.com/mall/active/eEcYM32eezJB7YX4SBihziJCiGV/index.html",
+      "match": "eEcYM32eezJB7YX4SBihziJCiGV",
+      "tokens": [
+        "__jdckZhf",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 19069,
+      "sha256": "0dcff80e1d38898439ad60169e9324d1d2093af2b8217bf24c6a4be51c84e05b",
+      "enc": 1,
+      "cipherBytes": 19102,
+      "cipherSha256": "0b8e10b84e011d21a07a6b8dbfcf95144b2e832e296de3fc589c0b21556fa8b4",
+      "file": "jd_zhf.jds"
     },
     {
       "id": "jd_jdjx",
@@ -278,7 +322,7 @@
       "sha256": "6c734394d552c6ea04c0dd3b0da1acf0d4bfa3db46b03512a0db4cc7605b1bcc",
       "enc": 1,
       "cipherBytes": 19055,
-      "cipherSha256": "c0cf26c3f4b1ec438a2ed10c312d825ece393f0723bf48e3d308750ef63ff32f",
+      "cipherSha256": "dcfce2b63d84bd678fe42447e63a3c4917fcd2ae7739853d1d18f9ded175d503",
       "file": "jd_jdjx.jds"
     },
     {
@@ -300,7 +344,7 @@
       "sha256": "baa25549e4ee6ac791e7d414da6a54c18e81ea8ea4d468202715f05bfba88d67",
       "enc": 1,
       "cipherBytes": 18982,
-      "cipherSha256": "c7d4424271b087e0cb56251441fa6040a4e6bbc3e87fe7612921d65ef72b9f6d",
+      "cipherSha256": "dab3f1649a59647eda826f992b554005746e9c3b362e7ad52aba06072e59c76e",
       "file": "jd_sjg.jds"
     },
     {
@@ -322,7 +366,7 @@
       "sha256": "b1cec894c0c0bd2dfe2770f9c4e27b96490cda6d04b987504fbe8511f3011eca",
       "enc": 1,
       "cipherBytes": 18865,
-      "cipherSha256": "b5751a7f1b08d5149fb448dfcf06cdb4892654efb1563059a52aaf1da461a481",
+      "cipherSha256": "3b94e8c7a85dfd4214c1ec99bc9a18cf332db56016f3f26fe86bb03099d8f0b7",
       "file": "jd_jyzs.jds"
     },
     {
@@ -344,7 +388,7 @@
       "sha256": "b2b763c55828b93affdc8ea303d78a57b537cd3335ad7d1ddb7bec6d651086c1",
       "enc": 1,
       "cipherBytes": 18846,
-      "cipherSha256": "dbb08641d615c67d33988b374c7e60851e720eda3cfd5f9346a77c1edd4d1c64",
+      "cipherSha256": "9d4207d72bc18df27818427d5e1b2221d2448fc6d0a9d9f3164144daeaf27d11",
       "file": "jd_aizb.jds"
     },
     {
@@ -366,7 +410,7 @@
       "sha256": "fab456507c2e4b6b909dd4d58ed14d1fd22850fbfeedf20063697fd489194113",
       "enc": 1,
       "cipherBytes": 18772,
-      "cipherSha256": "2e1a0ebf182d41689c5a127e412d6647e38bdc373a130c7ad0305897b08479c9",
+      "cipherSha256": "9ee743e24e45068023f1bbc7c5db18019f556f14510b3c8c464e6ac2dec1b076",
       "file": "jd_qqg.jds"
     },
     {
@@ -388,7 +432,7 @@
       "sha256": "522d910d1408e3f2a43276cc85f5c821898adbde43aa0be44f29f1a311cf2003",
       "enc": 1,
       "cipherBytes": 18623,
-      "cipherSha256": "64f8be8080106466754c2ea51a91688e957e238d7582380334564d536222fe86",
+      "cipherSha256": "693ad31b048b46d4edeba09693b4b5d6573a908a13b768c00d81dece1d7b939d",
       "file": "jd_jjg.jds"
     },
     {
@@ -410,7 +454,7 @@
       "sha256": "1386f27b254c2746ea5f7d74b2e42f62cacfa1f319770b23cbd0ebdd4273b8a6",
       "enc": 1,
       "cipherBytes": 18578,
-      "cipherSha256": "1abe7ba485bfb0649401e400d154ee97a55899a1eb16d763ab2e7fd8e887cafc",
+      "cipherSha256": "94885dc8f4773e9005a4937a4776696528363679bab54d327d209cc57fb734f7",
       "file": "jd_lxp.jds"
     },
     {
@@ -432,7 +476,7 @@
       "sha256": "08bb5fd2ef01556e5473674aaea711e13b6727edae2568ef97905dfcc7b593cc",
       "enc": 1,
       "cipherBytes": 18511,
-      "cipherSha256": "166d0166a068895bbcf1ef4dde23746715eeb7b7b4494796792949c5e3094e7a",
+      "cipherSha256": "20a63b129820771028cc177a700ddaa2ac67db729bced628eefe46cdea214733",
       "file": "jd_ppes.jds"
     },
     {
@@ -454,7 +498,7 @@
       "sha256": "7bdafe31fa12d22a86e67cf9fecc7ad92bc029e8d0923b3f6dccdaf9227d9489",
       "enc": 1,
       "cipherBytes": 18145,
-      "cipherSha256": "246e618ad8e8d87e6ad99fe0a86aafc112523c505f0391988c18d93bd7d625e5",
+      "cipherSha256": "0780e796989073d6036c5ab80129eaca1bdc33ece79403123b19c4e4899537e2",
       "file": "jd_sjds.jds"
     },
     {
@@ -476,7 +520,7 @@
       "sha256": "ce5cd79299ce35f3fc8a510bdfd9bb4b2d4b64595f9b4b15d1b80de6cd863431",
       "enc": 1,
       "cipherBytes": 18095,
-      "cipherSha256": "1e317e72ececf9f5dee4a6c69627ed5d94ef82cb5a8123e7ec9c73997b320885",
+      "cipherSha256": "f6ac1c6b1fdfd2f47564c47cde13460ece6c064494882c6644336c7a1f1c0f14",
       "file": "jd_ttgjd.jds"
     },
     {
@@ -498,7 +542,7 @@
       "sha256": "33ee7e7b01fb6112e98f48571ec78fcb69b3279b0b00f64ef24200f55f253797",
       "enc": 1,
       "cipherBytes": 18032,
-      "cipherSha256": "1ee4e891633fbd92ee129a205a4771f8cbc3cde1e61456d9b8e2c57dfbb3ab53",
+      "cipherSha256": "162a73ed5751b97f6ca76c696ba8142d1287465dbb8d2510562b1b59c153ed81",
       "file": "jd_xqmh.jds"
     },
     {
@@ -520,7 +564,7 @@
       "sha256": "aa3cec64f345c24763e56ca2800b7d8ea54207b51f33eb89d108ea9193fc49ae",
       "enc": 1,
       "cipherBytes": 17577,
-      "cipherSha256": "cfe8b251206d2d43a09e77caeeec09ac3aa570682a74ec32540e53ddf0cc8c51",
+      "cipherSha256": "111827f962d095ff72bdd48145df8840cfee18c2ec1a948be61ea8479c37fc47",
       "file": "jd_cply.jds"
     },
     {
@@ -542,7 +586,7 @@
       "sha256": "73486e0f13aa4eb49331d091c104e0da44d459c972a7e5b73c16ba2331be78a1",
       "enc": 1,
       "cipherBytes": 17169,
-      "cipherSha256": "04321f73d02ab6b4113bb5faa15839d6269adc35ee551c9b021dc817673e953d",
+      "cipherSha256": "f8804335ae2084012f0ec756b5d176ddd2887a549caf2aea433b8a5361ecfd98",
       "file": "jd_nfl.jds"
     },
     {
@@ -564,7 +608,7 @@
       "sha256": "a6eed06871718ae2c58ff400a6f5475846a9953c29d23ee886b01c7a6d2573f2",
       "enc": 1,
       "cipherBytes": 16984,
-      "cipherSha256": "73ab0e6c1406d5042233e243ef970af8de61adae295a14ce3ffa47e1ee8f17c8",
+      "cipherSha256": "6a1adc2e1ad2c548d216c498544f2fd6cbcfbc103332feccbb2a65e78e8359fc",
       "file": "jd_klhb.jds"
     },
     {
@@ -586,7 +630,7 @@
       "sha256": "b8db4b2397591dd181cb8591e042d7367ccaf7c386920ff4ea9815ce04d2a60e",
       "enc": 1,
       "cipherBytes": 16140,
-      "cipherSha256": "caa19a6a8dac595aa3f4e42c13a282750917dd768500a4007439993352fd7d35",
+      "cipherSha256": "fec2827eeddf295c839bdb88f2f1321e65ef5d686bdb278f211c3b367882f776",
       "file": "jd_jdzjb.jds"
     },
     {
@@ -608,7 +652,7 @@
       "sha256": "77d254c4554082b00c77481f8d1c98ef00e98476d826ad329fd7a0de004eb5a0",
       "enc": 1,
       "cipherBytes": 13502,
-      "cipherSha256": "a05dd75d115457fc701dd2a3d062b62265e88b9c9db2c6313fa20701c3adb058",
+      "cipherSha256": "bd06b87ded9b0b802b8ea03b2c562c6a66c3d4f68ffedade50558554f38de487",
       "file": "jd_zjd.jds"
     },
     {
@@ -630,8 +674,360 @@
       "sha256": "1aef8e230cacc015753b0d4434c2866dd5116ed2dbaef8e11902825b45ce2f80",
       "enc": 1,
       "cipherBytes": 10999,
-      "cipherSha256": "395b0ab79c238a7d2e5ac84848ec5bd249f1f19e88ca01951fd4588a26588a1f",
+      "cipherSha256": "bd8e0a6d0a563211baa106686f366a2d88ce0fd923b6ab342df28d4b844e0666",
       "file": "jd_wmjq.jds"
+    },
+    {
+      "id": "jd_yjwc",
+      "name": "一键完成",
+      "desc": "一键完成：只点页面上的一键完成/全部领取入口，不拉起子脚本（页面流程，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckYjwc",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 9144,
+      "sha256": "42aa386bbaac93a909f7b2696e1f7a02cf7cfcfbf12059d832f682470ce9efc0",
+      "enc": 1,
+      "cipherBytes": 9177,
+      "cipherSha256": "266640d6e0ccbe6f4ca177b51ccdf90f3320c67cbcab14615aba563b059e9606",
+      "file": "jd_yjwc.jds"
+    },
+    {
+      "id": "jd_sssp",
+      "name": "刷视频",
+      "desc": "刷视频：签到领 + 页面视频静音播放观看 + 领取奖励（页面流程）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckSssp",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 9108,
+      "sha256": "f5d1296ae8e33bdf2a1ad19a0ad5875dccb78b52954929e8ac9206599d756b2a",
+      "enc": 1,
+      "cipherBytes": 9141,
+      "cipherSha256": "5e0da5c0bb8115609008a67227157da19ae6298f058bbdb0f023505b6c0543df",
+      "file": "jd_sssp.jds"
+    },
+    {
+      "id": "jd_xszq",
+      "name": "小说赚钱",
+      "desc": "小说赚钱：签到领 + 页面阅读停留滚动 + 领取金币（页面流程，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckXszq",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8969,
+      "sha256": "269a197a92d5260b61ed3def756e8a84ad441b4a6e0e8ab5cfc04b5e91c58e78",
+      "enc": 1,
+      "cipherBytes": 9002,
+      "cipherSha256": "761b532ac3bb1d4cda9b54f7f0ee2006e225ea4a11cae61d42bc58ab6775088f",
+      "file": "jd_xszq.jds"
+    },
+    {
+      "id": "jd_zbcj",
+      "name": "直播抽奖",
+      "desc": "直播抽奖：直播间页面参与抽奖/领福袋（页面流程，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckZbcj",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8894,
+      "sha256": "b378c473ec19947b150e68574b1d10e77646bacd2cedd995c8d7396a19d4b0a3",
+      "enc": 1,
+      "cipherBytes": 8927,
+      "cipherSha256": "485a85fafebca2586570088c89d77374daa2846f0a605455af37f312a1fa4126",
+      "file": "jd_zbcj.jds"
+    },
+    {
+      "id": "jd_hdyx",
+      "name": "互动游戏",
+      "desc": "互动游戏：签到/做任务/领档位京豆，按文字点按钮（页面流程版）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3fcyrvLZALNPWCEDRvaZJVrzek8v/index.html?babelChannel=ttt106",
+      "match": "3fcyrvLZALNPWCEDRvaZJVrzek8v",
+      "tokens": [
+        "__jdckHdyx",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8637,
+      "sha256": "8c0ae6db15b8a74cb08550e9580c30cabb61aec406550c3e9e55423aec02e5f7",
+      "enc": 1,
+      "cipherBytes": 8670,
+      "cipherSha256": "58e6a5494ed48ab771435ad18e375e49a522f5d6c9afbfcd3607bc79f92c0f60",
+      "file": "jd_hdyx.jds"
+    },
+    {
+      "id": "jd_fzms",
+      "name": "服装美饰",
+      "desc": "服装美饰活动：按文字点签到/领取/去完成/抽奖等按钮（页面流程版，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckFzms",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8581,
+      "sha256": "d3c07680d1b1cea7ae084d596510115fb3507f3b53b18178451cc373a21b9cf3",
+      "enc": 1,
+      "cipherBytes": 8614,
+      "cipherSha256": "1ade12730b9040c2672c4447491b211059a9df7f18890b285c8516f188fe8604",
+      "file": "jd_fzms.jds"
+    },
+    {
+      "id": "jd_cjmx",
+      "name": "超级明星",
+      "desc": "超级明星活动：按文字点签到/领取/去完成/抽奖等按钮（页面流程版，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckCjmx",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8576,
+      "sha256": "f749636ffddf9662ef1ba9e93f82bbc1c5496e5aebdc277d61406fbba5fc48f4",
+      "enc": 1,
+      "cipherBytes": 8609,
+      "cipherSha256": "b476527f8b555415acd95fa013de1c83553cc83cb98f08707b72e8ffca732a38",
+      "file": "jd_cjmx.jds"
+    },
+    {
+      "id": "jd_jdts",
+      "name": "京东图书",
+      "desc": "京东图书：页面流程版签到/领取/答题入口（按文字找按钮点击，不自动选答案）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://book.jd.com/",
+      "match": "book.jd.com",
+      "tokens": [
+        "__jdckJdts",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8426,
+      "sha256": "4d5873faa173ba20ebba0156723f29c7286bdaea72a2002b0d09028738904f29",
+      "enc": 1,
+      "cipherBytes": 8459,
+      "cipherSha256": "b8dec2bd40e35caec271eb121978f37e139bbf1d9f9b321d037ec4695db56ca2",
+      "file": "jd_jdts.jds"
+    },
+    {
+      "id": "jd_nygf",
+      "name": "能源工坊",
+      "desc": "能源工坊：页面签到 + 领取奖励 + 造零件（页面流程）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3Fmevc3fZKGpTw1NGDvTcZptpQjh/index.html?babelChannel=ttt15",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckNygf",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8390,
+      "sha256": "63aaed1425742b2ca9a09a70353472ab53de59e70d62e5377d01a57595c6ca5e",
+      "enc": 1,
+      "cipherBytes": 8423,
+      "cipherSha256": "06ea9c262645b1f5daa01b72d0d1fe9f2d75ceb10670b4fc8b48075329abcd8d",
+      "file": "jd_nygf.jds"
+    },
+    {
+      "id": "jd_ttshy",
+      "name": "天天试好运",
+      "desc": "天天试好运：页面签到/试好运/领取奖励（页面流程，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckTtshy",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8383,
+      "sha256": "4c95aa6ea77e653e169d204b6d7f5d5751f07dd6569bb551672a343029d1669e",
+      "enc": 1,
+      "cipherBytes": 8416,
+      "cipherSha256": "7e90b0e79ab33da1f8ee769bbba852d5d0ad6df1ec309e7fa935d31943dcd67e",
+      "file": "jd_ttshy.jds"
+    },
+    {
+      "id": "jd_ttljx",
+      "name": "天天领惊喜",
+      "desc": "天天领惊喜：页面签到/领惊喜/领取奖励（页面流程，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckTtljx",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8279,
+      "sha256": "def3d8b144d9e847e51e0b6e8b724272df799523581d8b8daa3198e61fe8526e",
+      "enc": 1,
+      "cipherBytes": 8312,
+      "cipherSha256": "dc86a9b907115d6517fdd199288c2ace32212201962e4984c103cd76a29e9b09",
+      "file": "jd_ttljx.jds"
+    },
+    {
+      "id": "jd_joyyj",
+      "name": "JOY游记",
+      "desc": "JOY游记：页面流程版签到 + 任务领京豆/晶石（按文字找按钮点击）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3VeB2YCUT4XLVJKWM3W5wXMA7JXG/index.html?babelChannel=ttt1",
+      "match": "3VeB2YCUT4XLVJKWM3W5wXMA7JXG",
+      "tokens": [
+        "__jdckJoyyj",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8159,
+      "sha256": "d9c978397bb505d822d2158d84814be1f0f64a43f7ba4a81044f7904387157e9",
+      "enc": 1,
+      "cipherBytes": 8192,
+      "cipherSha256": "07e2bdabdefd757bbf60a87b4f69e5dc247eab405be857140c549f90a6b0e2ce",
+      "file": "jd_joyyj.jds"
+    },
+    {
+      "id": "jd_kdxg",
+      "name": "快递小哥",
+      "desc": "京东快递小哥（微信小程序活动）：页面版缺微信 unionId 时明确提示并 noop",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://qiwei-front.jdl.com/",
+      "match": "qiwei-front.jdl.com",
+      "tokens": [
+        "__jdckKdxg",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8111,
+      "sha256": "bc951c054536dfd4a8cbda9b5ee7cc405d071536d39486001a1345d2c76c7ebc",
+      "enc": 1,
+      "cipherBytes": 8144,
+      "cipherSha256": "f0bcfa003071cedcb481f4f1b37738b5ed481110e02a9004b5ab703c09de0dd4",
+      "file": "jd_kdxg.jds"
+    },
+    {
+      "id": "jd_hxj",
+      "name": "滑雪季",
+      "desc": "滑雪季：签到 + 开始滑雪/抽奖 + 领取奖励（页面流程）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckHxj",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 7919,
+      "sha256": "569969a99ed4d92cc6684b70b6798d7a02519720a11e5f4f99c55f7756acebfc",
+      "enc": 1,
+      "cipherBytes": 7952,
+      "cipherSha256": "7ebf2a79a7815f535e6de30b36ab02a212d3f5a8d74a937a8f2e919e38a5825f",
+      "file": "jd_hxj.jds"
+    },
+    {
+      "id": "jd_lgjsh",
+      "name": "流感季守护",
+      "desc": "流感季守护：页面内按文字找签到/去浏览/领取按钮点击（不抽奖不兑换）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/22waCSVVgE7bZ2PNR8EcuphmZAHd/index.html?has_native=0&hideNavi=1",
+      "match": "22waCSVVgE7bZ2PNR8EcuphmZAHd",
+      "tokens": [
+        "__jdckLgjsh",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 6884,
+      "sha256": "2146ee70176029e6fed9b04f4e1b1f0b5f8f06f677d18dc43dea828cd65b706d",
+      "enc": 1,
+      "cipherBytes": 6917,
+      "cipherSha256": "63fbeff5a2d0b44895a1f4f2be4ed37e004f6a7f0d15c4a60224e3bc1f06b4e1",
+      "file": "jd_lgjsh.jds"
+    },
+    {
+      "id": "jd_kbmy",
+      "name": "看病买药",
+      "desc": "看病买药频道：页面内按文字找签到/去逛逛/领取按钮点击",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3RLqT5qKR4uVAXKxezQTYL9ArSR2/index.html?sourceType=JDAPP_Kingkong_KBGY",
+      "match": "3RLqT5qKR4uVAXKxezQTYL9ArSR2",
+      "tokens": [
+        "__jdckKbmy",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 6751,
+      "sha256": "b26823bec202575e123ca0807a24b70e4c03d780e553be5a5551e8d31a8a9e0e",
+      "enc": 1,
+      "cipherBytes": 6784,
+      "cipherSha256": "00f3f18cc0d62be6cab18901ba15226b2d27528dbbcc019e9edd9ff625591bee",
+      "file": "jd_kbmy.jds"
     },
     {
       "id": "jd_lsxd",
@@ -652,7 +1048,7 @@
       "sha256": "4c661f2efdc378e6778368dcd4e26be6ad1c49d004177a04362a0584866c4145",
       "enc": 1,
       "cipherBytes": 36253,
-      "cipherSha256": "95c0b92cf834e049cedb4926ee5a08bda64a03cef57e0c2491a6e890c7da6ec9",
+      "cipherSha256": "21400e92a39eda47ecfea879bd1a7a7f1df183dded2c6c3cc52ad76f38329470",
       "file": "jd_lsxd.jds"
     },
     {
@@ -674,7 +1070,7 @@
       "sha256": "a3a225fd15ff27e5e76e46ce3ca28b75d384b5e315ae6dcf28e3e83d2a94530b",
       "enc": 1,
       "cipherBytes": 27575,
-      "cipherSha256": "4ca77f1b5d730d368d0b0340c82f47608a28a0d8bee3cf7ff397840692f0ee43",
+      "cipherSha256": "4d37b794c99218b01ecbc47a59cdf4675c12f5e459f97c5bac87a4d9d7d27cb9",
       "file": "jd_qyzxld.jds"
     },
     {
@@ -696,7 +1092,7 @@
       "sha256": "f4d20d8fb731c9a0f5639ba6581a0ceb4836a454ccba2411b6368a643f51ea21",
       "enc": 1,
       "cipherBytes": 21211,
-      "cipherSha256": "481c46202d89664e8adccb541af9bfcf23dbf1247d18ef6fc5f55167dd99ca37",
+      "cipherSha256": "e4019f7338750bfc38c333c309967fbb42d31c40cc8ebbd89f1e60fbdcd79a72",
       "file": "jd_wyqdzx.jds"
     },
     {
@@ -718,7 +1114,7 @@
       "sha256": "f3f84bfbd8fb1dfcb5f617731b90526f93b81adc0f3b6493c2ad56d0e398e566",
       "enc": 1,
       "cipherBytes": 13233,
-      "cipherSha256": "b99f47683e663b0aed5a7d4dd916bf17e14c90e1d3b2404d51cdea7c89adfe19",
+      "cipherSha256": "7770110fcf299d65be6a7064420df35a5ec7b3c8c0d8250c669d8c8f3eeb1f69",
       "file": "jd_jdms.jds"
     },
     {
@@ -740,8 +1136,52 @@
       "sha256": "e82edd945af155f04f778e4a83f3708d74c5ce580258b21ede4a1423123f956b",
       "enc": 1,
       "cipherBytes": 10167,
-      "cipherSha256": "4f0ce8a0e99b39e9b2737c777def838af78cf3ab3ac264bce0543707fcf89ec3",
+      "cipherSha256": "ac172dc37ca14c25583bb469d458d0fa91ae31837dc710d1cf87a6a8d6db9279",
       "file": "jd_qzqd.jds"
+    },
+    {
+      "id": "jd_jdxy",
+      "name": "京东校园",
+      "desc": "京东校园：页面流程版签到 + 浏览任务领豆（按文字找按钮点击）",
+      "category": "签到领豆",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/3B6CgwugAyBR67P3MSNhykj5Eqyr/index.html?mTabId=3B6CgwugAyBR67P3MSNhykj5Eqyr&babelChannel=ttt11&embedMTab=1",
+      "match": "3B6CgwugAyBR67P3MSNhykj5Eqyr",
+      "tokens": [
+        "__jdckJdxy",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8206,
+      "sha256": "b69d8f11a6015c148ee8bb274bc10943e78f2b3016757df62d53e439becbd51c",
+      "enc": 1,
+      "cipherBytes": 8239,
+      "cipherSha256": "422c42dc6d5878bb3ce3f391dc26a4e0eaa705ec0089775a9ac9ba1a9988b9d3",
+      "file": "jd_jdxy.jds"
+    },
+    {
+      "id": "jd_jdfw",
+      "name": "京东服务",
+      "desc": "京东服务频道：页面流程版签到 + 浏览任务 + 抽京豆（按文字找按钮点击）",
+      "category": "签到领豆",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/jpeZLX5Lb3gpwH98tAaB8Y1HY99/index.html?babelChannel=ttt1",
+      "match": "jpeZLX5Lb3gpwH98tAaB8Y1HY99",
+      "tokens": [
+        "__jdckJdfw",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8089,
+      "sha256": "33b097c68199acf94fd332cc70da6e230ec89ddc9212cb6ea02829ef7f329cd9",
+      "enc": 1,
+      "cipherBytes": 8122,
+      "cipherSha256": "85898c857ad98ac9d45f20b67d59a61265199981cef05e679cf986cdd942c294",
+      "file": "jd_jdfw.jds"
     },
     {
       "id": "jd_beansign",
@@ -762,7 +1202,7 @@
       "sha256": "00dbc607633b3ccd9346ac1bf16fdeed2e7e8fb062a51186ee38a05a422a8ec6",
       "enc": 1,
       "cipherBytes": 6944,
-      "cipherSha256": "3e9897883670fbda085777445e895bf58744e566e6f10d4afa01781982f0915b",
+      "cipherSha256": "4dba530b3cc0936cc8543e0ef4b40b075809d145972c4d11bc295b941c042a6d",
       "file": "jd_beansign.jds"
     },
     {
@@ -784,8 +1224,30 @@
       "sha256": "9b6bd39068004ec9928d51a73ce57b767d90151a2763aa4ca4324c26100fe809",
       "enc": 1,
       "cipherBytes": 15439,
-      "cipherSha256": "7559a4b5484bf1b83364c761811255819c967e0abe06c8ccbbba78364a39aadd",
+      "cipherSha256": "54b655be8fe0cf907df51b7b72690a7dff44d010470800f8ca5c7d6b53aeebb8",
       "file": "jd_lqzx.jds"
+    },
+    {
+      "id": "jd_gjbt",
+      "name": "国家补贴",
+      "desc": "国家补贴活动：按文字点领取/去完成等按钮（页面流程版，待真机验证，不下单不支付）",
+      "category": "领券",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckGjbt",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8598,
+      "sha256": "f6c0ba58a43030940d27506894ff2f31d8dde32c74112ec55187a1feffdb0861",
+      "enc": 1,
+      "cipherBytes": 8631,
+      "cipherSha256": "f2fa7fdccbefe73867611dd566d4e7863b2945121e33bce8922506285fda4d2e",
+      "file": "jd_gjbt.jds"
     },
     {
       "id": "jd_jrby",
@@ -806,8 +1268,52 @@
       "sha256": "1886b8bef103f102f2b36670d3feea219801b289548331a4e7037152c955f0aa",
       "enc": 1,
       "cipherBytes": 20657,
-      "cipherSha256": "53bbdd3f4b4b93ed58b63b78d57cf961a91d6a0a1e2d0fbf19a52fe7d30b5805",
+      "cipherSha256": "0c6a0bd54b6d78bdc6a2858b8eae45dc0cc99b652fed0809546f80e3f089770c",
       "file": "jd_jrby.jds"
+    },
+    {
+      "id": "jd_byzl",
+      "name": "捕鱼助力",
+      "desc": "京融捕鱼助力：进捕鱼页按文字点助力/领取/签到等按钮（页面流程版）",
+      "category": "金融",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://u.jr.jd.com/uc-fe-wxgrowing/catch-fish/index/?jdjrOrientation=landscape&jrcontainer=h5&jrlogin=true&channel=table",
+      "match": "jr.jd.com",
+      "tokens": [
+        "__jdckByzl",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8696,
+      "sha256": "973a06ddef54008c531d969d5a7c3bbf0e4f057073f0bd8ce06a0d89d2f8bc4a",
+      "enc": 1,
+      "cipherBytes": 8729,
+      "cipherSha256": "5d038b3a21ca050dc4ef39145ee0b6e211d31cd5361aa4051845a58035332a4e",
+      "file": "jd_byzl.jds"
+    },
+    {
+      "id": "jd_jrdl",
+      "name": "金融集电量",
+      "desc": "京东金融集电量：页面流程版领电量/开盲盒（按文字找按钮点击 + 在线停留）",
+      "category": "金融",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://u.jr.jd.com/uc-fe-wxgrowing/jr_game/blast2048/index.html",
+      "match": "blast2048",
+      "tokens": [
+        "__jdckJrdl",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 8465,
+      "sha256": "7b5c176df27849e4505d320ae7e8a7081e71f911d9c89d32df391956bfa4b7d4",
+      "enc": 1,
+      "cipherBytes": 8498,
+      "cipherSha256": "e38549dc2ab5fb1d7085a8f8ba6943fb60665abe22fbf73ce0db591d91632f58",
+      "file": "jd_jrdl.jds"
     },
     {
       "id": "jd_jrtz",
@@ -828,8 +1334,52 @@
       "sha256": "2bcbd2caf5e4da046b2915ed7e161d821192c22585a1c775055d02384cd9d53f",
       "enc": 1,
       "cipherBytes": 7512,
-      "cipherSha256": "bfc76e0c58da1bb66e790b304aa801a05b7b0bd99d53dfe2e1cdf3fe6b421d4e",
+      "cipherSha256": "665e04b0bd5efb6e4c6992328682a1209b9ba7375de5d53c6f1aaceb497a37b9",
       "file": "jd_jrtz.jds"
+    },
+    {
+      "id": "jd_jrzd",
+      "name": "金融赚京豆",
+      "desc": "京东金融「赚京豆」频道：页面内按文字找去完成/去浏览/领取按钮点击",
+      "category": "金融",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://member.jr.jd.com/member/coinQuest/coin/",
+      "match": "member.jr.jd.com",
+      "tokens": [
+        "__jdckJrzd",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 6711,
+      "sha256": "2b4b68e7144e46a49f071b65cbea16667f1095a33abde34d3b668d56d3c3a343",
+      "enc": 1,
+      "cipherBytes": 6744,
+      "cipherSha256": "5a4721a7d39ff014170c013821f4430bd83931a0e4270d431ee4467cbffbb51f",
+      "file": "jd_jrzd.jds"
+    },
+    {
+      "id": "jd_jrld",
+      "name": "金融领豆",
+      "desc": "京东金融领豆：页面内按文字找领取/签到按钮点击（省钱频道+金融签到）",
+      "category": "金融",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://member.jr.jd.com/activity/invest-earn-more/index/?channel=jfyx",
+      "match": "member.jr.jd.com",
+      "tokens": [
+        "__jdckJrld",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 1,
+      "bytes": 6474,
+      "sha256": "16e0c0808740451ed918803bd431a99ab8dc87d903ec84a97afbcf62b560adf1",
+      "enc": 1,
+      "cipherBytes": 6507,
+      "cipherSha256": "12ca8274f29f3146fde2e126f5d21efc1faa8228451912e22919451bc570c4f8",
+      "file": "jd_jrld.jds"
     },
     {
       "id": "jd_rankvote",
@@ -850,7 +1400,7 @@
       "sha256": "d660f3e87fdae904ac9096c24b6559cc3b702645f16233ec2dd4238104846356",
       "enc": 1,
       "cipherBytes": 7901,
-      "cipherSha256": "32a3f8c327b9d7d23bf9df2505c9621c4c6a12cc5eecdbc3116df07ec579154f",
+      "cipherSha256": "6501333c13f1021b6ab3c7ab6ce5236335955052ece4df328864508ac5daf342",
       "file": "jd_rankvote.jds"
     },
     {
@@ -872,8 +1422,30 @@
       "sha256": "3426537b19a2261041cbf02fe700a3810e74f3ecbf2cb5103daa6aed9faa66fe",
       "enc": 1,
       "cipherBytes": 8958,
-      "cipherSha256": "8b14a397bccb767b0b248579e7122b415c91694840e9fc3767b113c0c036e249",
+      "cipherSha256": "c870fe12df545983f103bdd77d38f93cee33ded03626075e5fa23bf2977e4eda",
       "file": "jd_beans_7days_new.jds"
+    },
+    {
+      "id": "jd_sytj",
+      "name": "收益统计",
+      "desc": "收益统计（只读）：汇总页面京豆/收益数字上报，不点击领取",
+      "category": "统计",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/mall/active/489nMDh5uCXJqx5B3VbQTKTz5bpr/index.html",
+      "match": "489nMDh5uCXJqx5B3VbQTKTz5bpr",
+      "tokens": [
+        "__jdckSytj",
+        "JdckBg.log"
+      ],
+      "order": "last",
+      "version": 1,
+      "bytes": 5523,
+      "sha256": "6ed41fa766de4e618bc3b54b78e59aa67dd1200450a9344904c22119c308bd37",
+      "enc": 1,
+      "cipherBytes": 5556,
+      "cipherSha256": "48fbdb5f5e62cc22e234e9567eb298045e814f2c128a008401a6039a75b2a584",
+      "file": "jd_sytj.jds"
     },
     {
       "id": "jd_weblogin",
@@ -894,7 +1466,7 @@
       "sha256": "67baf4677adca788bde7912ed05e233f41630f2a5261c2e217273d6d3e79a576",
       "enc": 1,
       "cipherBytes": 3767,
-      "cipherSha256": "81dfb117f2d0197e035706c7c2373677728a068f874672ecfab9d746e3aa06d1",
+      "cipherSha256": "2edfc26607bb07337c42edafc634d9fdf4d1193df8304e92dbf8c524cc1ad1b1",
       "file": "jd_weblogin.jds"
     },
     {
@@ -916,7 +1488,7 @@
       "sha256": "88498dbcfe2cea76661271daf57a842ec6c513732c6066dfbe6acc5019794cb6",
       "enc": 1,
       "cipherBytes": 2685,
-      "cipherSha256": "cb7521fc295973fc0be1a88ea918f8cec647e33b63a68a396b2846304e20d0a4",
+      "cipherSha256": "e72a4f0775ef9688660db14c7daef6ad6c1abea3a857adfe6a0b35889d6caf04",
       "file": "jd_ckdump.jds"
     },
     {
@@ -938,7 +1510,7 @@
       "sha256": "6b7685c799c823f5ee3a8e4bcd76e4e97c3b7674b130e9bfd9312f5ad204c785",
       "enc": 1,
       "cipherBytes": 2174,
-      "cipherSha256": "d823a7a457781102b6b49dd699fa68a6592ac224b65909b52c6edd591f7638b8",
+      "cipherSha256": "f3252256933e6cfe6774c5bbfb1a68de5f421dfdd1497b9181d3aebb89008daa",
       "file": "jd_diag_lqzx.jds"
     }
   ]
