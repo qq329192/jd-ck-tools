@@ -28,7 +28,7 @@
 
 | App | 最新版本 | 发布日期 | Tag |
 |---|---|---|---|
-| 豆豆管家 | **v1.69.2** | 2026-12-20 | [`lsp-v1.69.2`](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.3) |
+| 豆豆管家 | **v1.69.5** | 2026-12-28 | [`lsp-v1.69.5`](https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.5) |
 | JdCkCapture | v1.10.2 | 2026-10-26 | [`capture-v1.10.2`](https://github.com/qq329192/jd-ck-tools/releases/tag/capture-v1.10.2) |
 | JdQlPush | v1.0.0 | 2026-10-26 | [`push-v1.0.0`](https://github.com/qq329192/jd-ck-tools/releases/tag/push-v1.0.0) |
 
