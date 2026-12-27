@@ -1,12 +1,6 @@
 {
-  "v": "1.69.4",
-  "c": 149,
-  "note": "面板地址无协议时默认 HTTPS；脚本误判成功修复。",
-  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.4"
+  "v": "1.69.5",
+  "c": 150,
+  "note": "未下载脚本不再调度刷屏；日志界面美化；32项检查修复。",
+  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.5"
 }
-
-
-
-
-
-
