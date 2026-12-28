@@ -1,6 +1,6 @@
 {
-  "v": "1.69.5",
-  "c": 150,
-  "note": "未下载脚本不再调度刷屏；日志界面美化；32项检查修复。",
-  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.5"
+  "v": "1.69.6",
+  "c": 151,
+  "note": "可靠性修复：ForceRefresh成对状态、SyncEngine逐项合并、PanelWatch退避分桶、分身归属。",
+  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.6"
 }
