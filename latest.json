@@ -1,6 +1,1 @@
-{
-  "v": "1.69.7",
-  "c": 152,
-  "note": "桌面小组件主账号今日获取修复：pin规范化、汇总模式preciseGain全账号、未知余额不再冒充+0。",
-  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.7"
-}
+{"v": "1.69.8", "c": 153, "note": "更新弹窗下载线路修复：选择下载线路不再只有取消，四条线路可选。", "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.8"}
