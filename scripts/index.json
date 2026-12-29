@@ -2,7 +2,7 @@
   "schema": 2,
   "name": "豆豆管家 · 脚本仓库",
   "enc": "aes-256-gcm",
-  "updatedAt": "2026-12-27T14:47:18+08:00",
+  "updatedAt": "2026-12-29T12:51:50+08:00",
   "minAppVersion": "1.55.0",
   "count": 68,
   "categories": [
@@ -36,7 +36,7 @@
       "sha256": "ab75474d81a1a6d30da9f7ab797ce421c04fd27b1f0d8751830f075a66b46d6b",
       "enc": 1,
       "cipherBytes": 76152,
-      "cipherSha256": "bf7bacbaaadf0ab0a693528f87ff43e92a9692f4ac18d10a52961e59f35f1284",
+      "cipherSha256": "0fdd5ae58b8620078f05013bf9335796e7a5919adbfe490dbef0a7291db32ea6",
       "file": "jd_farm.jds"
     },
     {
@@ -58,7 +58,7 @@
       "sha256": "a368671d1aca10e584718484039bfab5bc426b53ea48c559caae8bdcbad652f3",
       "enc": 1,
       "cipherBytes": 75460,
-      "cipherSha256": "98390f4b5d4ae73735a21ddc03bcaf32234764a10338c7c2d0430c8df0143a2d",
+      "cipherSha256": "a29dba2a8816cf501a3dfa2d746522550a7e6221437e298eef9ec1234b510cb5",
       "file": "jd_jdtjnc.jds"
     },
     {
@@ -80,7 +80,7 @@
       "sha256": "ea463b49c2bf51e5958d6517202bcb0a089451e26749950409728853eec504c6",
       "enc": 1,
       "cipherBytes": 27323,
-      "cipherSha256": "08c364b3019fc4956b27fc51166df9e040f29ef37401978045b64d71bd4501c2",
+      "cipherSha256": "8f52d5b1f4f21896a1e75ed87512269af5ef2042d63c7b096da1a1277a8b7618",
       "file": "jd_plantbean.jds"
     },
     {
@@ -102,7 +102,7 @@
       "sha256": "c5ba90383f3aea909aa916f9e7e41668d05b3990d436a34dcc36be6b195152f7",
       "enc": 1,
       "cipherBytes": 22918,
-      "cipherSha256": "ce472ce1f8689aa600f11f797bdcf535695505089d02f270333d392828662da2",
+      "cipherSha256": "7524a67a446ce6caebc078c9da394de56ad32f2b8270737b3c8f495bd5a6c099",
       "file": "jd_nczp.jds"
     },
     {
@@ -124,7 +124,7 @@
       "sha256": "4caabe4dd98eee6ed0b71158f59271c94f827a4a160422a7e80bf46cb6454d47",
       "enc": 1,
       "cipherBytes": 9025,
-      "cipherSha256": "e186dbf9a4fbed1306e293817b490d61e3fd9d5d5d6a720c3b40d306c1485f33",
+      "cipherSha256": "38db85756c39de4956fb79660b5684a2da4e6a3fb3091c03d2b9fe652cf077cb",
       "file": "jd_shdt.jds"
     },
     {
@@ -146,7 +146,7 @@
       "sha256": "5e69df8c6044edc04f35443ed663be0cd9007d296fbcd3263ff223e2eddcf691",
       "enc": 1,
       "cipherBytes": 37279,
-      "cipherSha256": "23d2adcc7b18d82e43ad449139c04e2b1dbc29780902515bdcebee84c10a03b3",
+      "cipherSha256": "546f2f27466ea77a7b27fdd1f87cb2fa3ceea135a09913cd60946046705b3c6e",
       "file": "jd_egg.jds"
     },
     {
@@ -168,7 +168,7 @@
       "sha256": "1d127df072eea3ed39768e7af9b254e29bbb185e40f8209507c206a93bcb7944",
       "enc": 1,
       "cipherBytes": 36264,
-      "cipherSha256": "b34d5e3af83ea62f9e08c851be0a861959b6432791d46f645254603afa844d9e",
+      "cipherSha256": "811f65f0b57427379bf38c2f606fa5e9e551b3ed2aab24b1502d612fc9285fbe",
       "file": "jd_jdpm.jds"
     },
     {
@@ -190,7 +190,7 @@
       "sha256": "1f18c6d39d3df173fe414f0da1f6cbdf136c0c370d4b2ac366565e042eaf2e08",
       "enc": 1,
       "cipherBytes": 28854,
-      "cipherSha256": "f7e67a887485314af0a9e29d135e4e0ac2da81692de0ab1a8de467a90ee71ccc",
+      "cipherSha256": "4cfb968e173016c14106028fda7992e7fbf4b0589bcfbe63ba94c3ce68473047",
       "file": "jd_hlxyj.jds"
     },
     {
@@ -212,7 +212,7 @@
       "sha256": "2ac60edb35bdda8007edb5f1cb393339cfa8a4ca5e6a02251c33bd2062ebbe8d",
       "enc": 1,
       "cipherBytes": 25072,
-      "cipherSha256": "c9cccc9e8a3fb10b540f47cdfe111ed6ac0b7e9019e87f4b813d847c3d834050",
+      "cipherSha256": "d50bab986376c08f9f91ca4997517269db7b50d13fb11c63fe2f641a743e1ce9",
       "file": "jd_aizb.jds"
     },
     {
@@ -234,7 +234,7 @@
       "sha256": "3964b887b374c4aeddad678158de7f41d2df7023fea0bb5031f405a6a375bb7a",
       "enc": 1,
       "cipherBytes": 25060,
-      "cipherSha256": "2f26aa631096d5d6a504adfd64a0cd440d1a3f42904f1622951a059cdf35e72d",
+      "cipherSha256": "db20aa5855de710712f001ae52821b3328a70eb47b362424b7cacca12645f4d4",
       "file": "jd_cjyhl.jds"
     },
     {
@@ -256,7 +256,7 @@
       "sha256": "cefff4aefd81de6d5bdfcf1efdacb27fcd6aa8fdff797098851d9564b685cba7",
       "enc": 1,
       "cipherBytes": 22977,
-      "cipherSha256": "6a8fba4df99ea0df23102abcbb29e48c24b0c33edf18d1234a7e6dcfd96776ed",
+      "cipherSha256": "5bc11d40976fc57f1744bdce9cec02b21229d88e66b171872cfbfde06d9b8fc0",
       "file": "jd_qqg.jds"
     },
     {
@@ -278,7 +278,7 @@
       "sha256": "22799539e70b4969a8bc7c15422b9c2e6d0760c1708b5f2a911fb7d8ec4d189d",
       "enc": 1,
       "cipherBytes": 22972,
-      "cipherSha256": "d9ff7e5758acab924e7ce37b2323270cdb268a05d646144bd47b2c6152a42b07",
+      "cipherSha256": "4c6049e41b9138eb5af0c9813734773543d63c067dceeb3afcd841265fc8aca6",
       "file": "jd_cply.jds"
     },
     {
@@ -300,7 +300,7 @@
       "sha256": "43b4d7f42f18acd152006aedfb73ca86196248363d661454d2a95d0251d8d59c",
       "enc": 1,
       "cipherBytes": 22728,
-      "cipherSha256": "0db5400fe0e1b67deb8f702f31ac2bcb029f17851c4d75e7ee3e8bdc14a393e2",
+      "cipherSha256": "172b73cea0091130fc8a816805cc2e7f2132853188de294e2775f4b1778c20d4",
       "file": "jd_lxp.jds"
     },
     {
@@ -322,7 +322,7 @@
       "sha256": "6a90850648297430d1b5d94ad0a2dc7ded7fedfc62e35106a6108493c063f817",
       "enc": 1,
       "cipherBytes": 21881,
-      "cipherSha256": "81503d0f0b09c63b09d126101566ec6c60bb5e54ee650d3309eba47ad5fd7dcd",
+      "cipherSha256": "ba5a81920e1a0dc5fb067e871e98700cdf536019a75cdae279fa82750f9ea071",
       "file": "jd_jdjx.jds"
     },
     {
@@ -344,7 +344,7 @@
       "sha256": "f930afedc539aa157de7e6cea59f577673af8e9c1d16443dcb1a8f0960d339ee",
       "enc": 1,
       "cipherBytes": 21875,
-      "cipherSha256": "22566ade7fb4e1c719c659102b9888d9c63bf56d054fc3498d166b038935f44d",
+      "cipherSha256": "94e1a5ec613e9623801aaff134c1f3f02ceaa65ee374bed83372bfe1a16ff47d",
       "file": "jd_sjq.jds"
     },
     {
@@ -366,7 +366,7 @@
       "sha256": "76b66ea6f685f50b0ed058e924bae1bacf415a72a2cfef4b77f087914016ddfb",
       "enc": 1,
       "cipherBytes": 21618,
-      "cipherSha256": "8f596aa41522683507ee1f2a2317636d92a73979d739a8a1cea04272288f6e00",
+      "cipherSha256": "3ca0c4c43eb4967df80204c3623662efc7a2587663d4d9710c1ca92bdb088f1c",
       "file": "jd_jyzs.jds"
     },
     {
@@ -388,7 +388,7 @@
       "sha256": "36f81ba449648d2fd83f54a00d668d2caa640aa9ca717325103a3329a351c557",
       "enc": 1,
       "cipherBytes": 21549,
-      "cipherSha256": "a5e87a4e342387e72903304c08906dfdd0282da4a0d06cd6162dd288a6f9ea8f",
+      "cipherSha256": "910d1d13de50073732fa213fad3b08d6ab5b0412cf256297a070306328db3172",
       "file": "jd_yhfg.jds"
     },
     {
@@ -410,7 +410,7 @@
       "sha256": "641cbbed57e55c9d78e9ebaa82bfd78973ef54c57396f877cd31b2681761ad4d",
       "enc": 1,
       "cipherBytes": 21536,
-      "cipherSha256": "ab853aaf3203ad7344ee595f92970aa2235ceec627149d1479d29e4e8a5c3837",
+      "cipherSha256": "704d6858d174296dc51c902c6911af3870eb990a478724a3d547c5a109f47cb6",
       "file": "jd_ppes.jds"
     },
     {
@@ -432,7 +432,7 @@
       "sha256": "179d7a01bfa0368e5b2dc6ab1061d512bf8292b54de5c14bae3672ef72388e31",
       "enc": 1,
       "cipherBytes": 21370,
-      "cipherSha256": "da3ce046644c4c9141c6b6c3fea84c274872774dbc7f9e5ec4518ce7a0fb564c",
+      "cipherSha256": "875834af73792469bb5174521decddf8d60f7aeef4f337073466086218242074",
       "file": "jd_jdtj.jds"
     },
     {
@@ -454,7 +454,7 @@
       "sha256": "1117a1a68a5792a36381cf06fffb81c3a71eee65f81ec7e574352774d26aaf65",
       "enc": 1,
       "cipherBytes": 21298,
-      "cipherSha256": "4744d78095b433215901814a07c40585e2db149160c407625ac1a431a436ecd7",
+      "cipherSha256": "84d97937fbc2f73ddebf4eafd3a6c6991eafdb545630454e2d8403051f60dab2",
       "file": "jd_jjg.jds"
     },
     {
@@ -476,7 +476,7 @@
       "sha256": "d48e5eb52e7fe5239a7d53da806422e2f622176c4047e706114962018f2045f6",
       "enc": 1,
       "cipherBytes": 21282,
-      "cipherSha256": "b6336b6f6c6b38302868f121f04d42a352a8422b1594cd742fb3b87ada816117",
+      "cipherSha256": "d11193e409c86a9957b95ca3bc973945d9c6ce7fecef3a2624599f5c13496009",
       "file": "jd_zhf.jds"
     },
     {
@@ -498,7 +498,7 @@
       "sha256": "1ba0a79b772d716ca55f85fa0599533008357ff5595db0bc16defcff6f6dd0a9",
       "enc": 1,
       "cipherBytes": 21274,
-      "cipherSha256": "835e610a253307b28b378d7a4e2f88d091814148abc460c5e2643b2df42f0f33",
+      "cipherSha256": "c156eb101322509f7779ffd2eeb4c90f3a5e28ce587472deb4de6990371c389c",
       "file": "jd_nfl.jds"
     },
     {
@@ -520,7 +520,7 @@
       "sha256": "84849530b02ad057a2bccb24d91cda25a01fe5f5335095210c6bcf064d306d07",
       "enc": 1,
       "cipherBytes": 21026,
-      "cipherSha256": "a86798027b63a8f4073a7124140de1c11031fcb6b15b24c8067d3e31d4ec9f16",
+      "cipherSha256": "8d43b0fec175f727f7f40d28580b322f239e78f10991a07f4c1fbffc23ec2beb",
       "file": "jd_xqmh.jds"
     },
     {
@@ -542,7 +542,7 @@
       "sha256": "e60d2d79a8d6fd9d006515a076dbb6c588f6dbadd47272068ed3661c92d9e2b4",
       "enc": 1,
       "cipherBytes": 20827,
-      "cipherSha256": "7e18b049adf1e9251aa2ab0cfbe2193337c391ebf7763a50214432d8bc7410c3",
+      "cipherSha256": "226cab0fa92b2341418011d6e0636e41ef1e9f51e06373cb094f4ec34c93000d",
       "file": "jd_sjds.jds"
     },
     {
@@ -564,7 +564,7 @@
       "sha256": "42142ca9c1295b0873c4d7c1df6bf5030ada8db004d4e2b76ebc165e70d65fd5",
       "enc": 1,
       "cipherBytes": 20732,
-      "cipherSha256": "9fecf21359af2b77c91f878290a46c372aefb54e7aa87a2fbf1b9d445ceb19d6",
+      "cipherSha256": "3f7747f9f1de4dd8c8ebdf76c1a6a0310d4e931ac0643b6660180b1ff6f6de5b",
       "file": "jd_sjg.jds"
     },
     {
@@ -586,7 +586,7 @@
       "sha256": "c2093887bf6154785d1b6921b709e71b8726c28890de69ee8c70cdc236500bfc",
       "enc": 1,
       "cipherBytes": 20506,
-      "cipherSha256": "408920ffd65fa3990eda9262998ce6da1e76c6be1b14815be218f6167aca789a",
+      "cipherSha256": "adb84008d00938e070613bfa7bb56b81f81b7f8d54a1deafd5e8d30b4f265671",
       "file": "jd_jdzjb.jds"
     },
     {
@@ -608,7 +608,7 @@
       "sha256": "70f03449e7ee8638885875449f2d24aa42d81fc25099caab0e7dd5f940749265",
       "enc": 1,
       "cipherBytes": 19794,
-      "cipherSha256": "e123576fa37ee5033fc239cb1cab5d088bed58d1347a5ed0256aa530ae31bbf0",
+      "cipherSha256": "7a81de853347bc1b43cfd75a11244f966579bc8152a20c4ceb1311fa3c8b1cd3",
       "file": "jd_klhb.jds"
     },
     {
@@ -630,7 +630,7 @@
       "sha256": "11b80cb005b5199a7b97c517b482b2fdc23036ef8c387e59722611be12909869",
       "enc": 1,
       "cipherBytes": 19688,
-      "cipherSha256": "b4515a2e0714704b0f6f1b4cbcb65aed3d1de4730a44d72cc4bbe86f8b95ca58",
+      "cipherSha256": "9f1529d0d6432cc79c57091de40b6682c3919d1e6c88ca52b97a62e5feb93651",
       "file": "jd_zjd.jds"
     },
     {
@@ -652,7 +652,7 @@
       "sha256": "114e0aaadc54825cab1e61358a7ccdcb86393d4685f758849855ae7f3becd81e",
       "enc": 1,
       "cipherBytes": 19554,
-      "cipherSha256": "0a69f6aa98f51f1eb7c25e5872eaa3424fb8564a3eb8c23330a045e6dbc736ea",
+      "cipherSha256": "1724fecd6b97a07ad2e82941003b5b8f8f6a30b1d6b426f40e1353a41c4966a6",
       "file": "jd_ttgjd.jds"
     },
     {
@@ -674,7 +674,7 @@
       "sha256": "ab94649ab9837c3f43aa745f02521c904e817782bc78bb85e26f7fdfd7c0f5eb",
       "enc": 1,
       "cipherBytes": 14532,
-      "cipherSha256": "10abd4f71c25830d7560f7282b507ed4892ca24c042c133456f3a24fcc8dd061",
+      "cipherSha256": "69ca21f1f541ceb78bf52892ccf7ce33f0a6ca9bfeae0db6a31817da11928dda",
       "file": "jd_wmjq.jds"
     },
     {
@@ -696,7 +696,7 @@
       "sha256": "d3e26de611ba6f0247427971bda3899e6126c53dfa795ad9da4dfeb008066a58",
       "enc": 1,
       "cipherBytes": 10070,
-      "cipherSha256": "08fe589e461e9f8b18170f16c238c433f4ab509680160a526c6e8a4c49775eed",
+      "cipherSha256": "91ea4c9a9fc7a799a03453170db3f6ad6cf05b271576a37fd50c69723aa78a6f",
       "file": "jd_hdyx.jds"
     },
     {
@@ -713,12 +713,12 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 1,
-      "bytes": 10034,
-      "sha256": "9b9b42396e43ef9c45143e03701f3a53c72a5349c82892cbacd5808c4ea118dc",
+      "version": 2,
+      "bytes": 9877,
+      "sha256": "13ff107ac69df8c9c8203fe14211375352286da35a11a4dc3a14bd976fda774a",
       "enc": 1,
-      "cipherBytes": 10067,
-      "cipherSha256": "00cb55836cade877313dbba7552259a7f0cbb3b3bf3888049747849cb5f7e41e",
+      "cipherBytes": 9910,
+      "cipherSha256": "08cc663d49f8d613d12735c1883054bd7d78be3443a31fef7729ee0ec09f9c9a",
       "file": "jd_xszq.jds"
     },
     {
@@ -735,35 +735,13 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 1,
-      "bytes": 9957,
-      "sha256": "b18c330b629cdc7241a77dd5db817c504c278005143f4757a7e6c3e67da18a11",
+      "version": 2,
+      "bytes": 9782,
+      "sha256": "ea99ad67c912673324e1e11b795a441ccd28f76041ab4ed4833dff1db3eda523",
       "enc": 1,
-      "cipherBytes": 9990,
-      "cipherSha256": "e05914d1b1145da2c0235a3ae63115ac360428939bca93545b72daa518ca7d17",
+      "cipherBytes": 9815,
+      "cipherSha256": "32e6a85de00e4a44ef226ca988e54b73dcf8ca97f3cc02639637ece47e9cfa8b",
       "file": "jd_yjwc.jds"
-    },
-    {
-      "id": "jd_sssp",
-      "name": "刷视频",
-      "desc": "刷视频：签到领 + 页面视频静音播放观看 + 领取奖励（页面流程）",
-      "category": "京豆任务",
-      "engine": "webview",
-      "risky": false,
-      "url": "https://pro.m.jd.com/",
-      "match": "pro.m.jd.com",
-      "tokens": [
-        "__jdckSssp",
-        "JdckBg.log"
-      ],
-      "order": "",
-      "version": 1,
-      "bytes": 9929,
-      "sha256": "d3276f30ea793a850bb279ef3f718fbb6ffaec60787bca20de664e5a5dddae9d",
-      "enc": 1,
-      "cipherBytes": 9962,
-      "cipherSha256": "099fb643bfad5b2710eeaa67f80107100b2db3e55d6fdfecfc1a271824c6e3dc",
-      "file": "jd_sssp.jds"
     },
     {
       "id": "jd_cjmx",
@@ -784,8 +762,74 @@
       "sha256": "b1db68c7df58eaeda1bd116c4275c3f094a174cfe78604644f71c9bbad5f39ae",
       "enc": 1,
       "cipherBytes": 9784,
-      "cipherSha256": "2f3f8f2951d6056b227245e99c6643dc0e20a18c153fa756c5e9a30df4868ac8",
+      "cipherSha256": "29c43f92f211e308a8bfff75976ad9700b578c59488697faf545f2a4b914819e",
       "file": "jd_cjmx.jds"
+    },
+    {
+      "id": "jd_sssp",
+      "name": "刷视频",
+      "desc": "刷视频：签到领 + 页面视频静音播放观看 + 领取奖励（页面流程）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckSssp",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 2,
+      "bytes": 9750,
+      "sha256": "d8fbeee9ffbb60dca94218e5fd31c9cba3dd96468a9921dd69acbbf887073517",
+      "enc": 1,
+      "cipherBytes": 9783,
+      "cipherSha256": "08cc39e97acba443d7d9cde0a3eb94ddeb64ff8bf412d747ec7a53627f47cb79",
+      "file": "jd_sssp.jds"
+    },
+    {
+      "id": "jd_hxj",
+      "name": "滑雪季",
+      "desc": "滑雪季：签到 + 开始滑雪/抽奖 + 领取奖励（页面流程）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckHxj",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 2,
+      "bytes": 9584,
+      "sha256": "a6b3c6ee47f2e03f07da7b0bd4353f1fd1917cefa744d40ee67e11edbdc7c647",
+      "enc": 1,
+      "cipherBytes": 9617,
+      "cipherSha256": "3ed74bda49a41f9ac41b8b4b9fa0bfdd979743a9a39cba5794e933c4a78ce610",
+      "file": "jd_hxj.jds"
+    },
+    {
+      "id": "jd_fzms",
+      "name": "服装美饰",
+      "desc": "服装美饰活动：按文字点签到/领取/去完成/抽奖等按钮（页面流程版，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckFzms",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 2,
+      "bytes": 9546,
+      "sha256": "49d8ca6367726213f29180349b1bc4d36cf925f46e3b44431df8e8617f50950d",
+      "enc": 1,
+      "cipherBytes": 9579,
+      "cipherSha256": "9fc361e6940cf7c0f6d794fd8e6546b9484d4aaae2a4cc3181f849d55a3ca55b",
+      "file": "jd_fzms.jds"
     },
     {
       "id": "jd_zbcj",
@@ -801,35 +845,13 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 1,
-      "bytes": 9707,
-      "sha256": "c6be995138536eb53c1bdbe0f06eb708ab247055d95e115252a71975e18045fa",
+      "version": 2,
+      "bytes": 9213,
+      "sha256": "6755ec9c345286a9d9ea69b78f03c895ded628b13ce35d31d28f81c5f39cd818",
       "enc": 1,
-      "cipherBytes": 9740,
-      "cipherSha256": "cd1c4c577406db00a7bf54ed3d63bde5afe9fa65c93a380fb47c543ffa7a52b0",
+      "cipherBytes": 9246,
+      "cipherSha256": "72fb13208e501adf74980081c9f567f4019ee646f9050c9208abbc420c3f4d1b",
       "file": "jd_zbcj.jds"
-    },
-    {
-      "id": "jd_ttshy",
-      "name": "天天试好运",
-      "desc": "天天试好运：页面签到/试好运/领取奖励（页面流程，待真机验证）",
-      "category": "京豆任务",
-      "engine": "webview",
-      "risky": false,
-      "url": "https://pro.m.jd.com/",
-      "match": "pro.m.jd.com",
-      "tokens": [
-        "__jdckTtshy",
-        "JdckBg.log"
-      ],
-      "order": "",
-      "version": 1,
-      "bytes": 9196,
-      "sha256": "7abb91679add0807aa4473582f659c86f97b226fcd674a4c18dcea11a05b2d0a",
-      "enc": 1,
-      "cipherBytes": 9229,
-      "cipherSha256": "72d91e54c8833ca72bd64b2f6b08c3016d848975606265054042b4812319c047",
-      "file": "jd_ttshy.jds"
     },
     {
       "id": "jd_joyyj",
@@ -850,8 +872,30 @@
       "sha256": "aaebce4d11f1a67f7a26b31ba0239d3113f06dd048714c87481e27688ec50a36",
       "enc": 1,
       "cipherBytes": 9187,
-      "cipherSha256": "1ebdeeae202cc2c2a958f98fdb0f89961f0315963585a76726e01660fbca802b",
+      "cipherSha256": "18fb37d564041ef2ac337ca266922b8f23cd869973d40935bd0892c4d10d509f",
       "file": "jd_joyyj.jds"
+    },
+    {
+      "id": "jd_ttshy",
+      "name": "天天试好运",
+      "desc": "天天试好运：页面签到/试好运/领取奖励（页面流程，待真机验证）",
+      "category": "京豆任务",
+      "engine": "webview",
+      "risky": false,
+      "url": "https://pro.m.jd.com/",
+      "match": "pro.m.jd.com",
+      "tokens": [
+        "__jdckTtshy",
+        "JdckBg.log"
+      ],
+      "order": "",
+      "version": 2,
+      "bytes": 8985,
+      "sha256": "778c2e29beadb1a6626d374df35df79d1592378bcdd50f8e9bf03ba7af4bfac5",
+      "enc": 1,
+      "cipherBytes": 9018,
+      "cipherSha256": "29ac0ef74ce37f49d9aaf4d12ca7899063e2f2b44072a284a93cc50c20121897",
+      "file": "jd_ttshy.jds"
     },
     {
       "id": "jd_ttljx",
@@ -867,57 +911,13 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 1,
-      "bytes": 9092,
-      "sha256": "f08c817773b45e0bd2873a15afbf52b6b00dccbddad7e02be4c83886843f4826",
+      "version": 2,
+      "bytes": 8881,
+      "sha256": "52293905f377fce4d73bfae22fd41698edae5d3e95e93c77bbd4acf0e3289129",
       "enc": 1,
-      "cipherBytes": 9125,
-      "cipherSha256": "2a61eb2cf6d3708991e0279cce5897f3417d47c716d91b18c002010e300df48f",
+      "cipherBytes": 8914,
+      "cipherSha256": "22b74b3ec72178b77ea5965c41e968148412a405c29bd4a109f31090f1404185",
       "file": "jd_ttljx.jds"
-    },
-    {
-      "id": "jd_fzms",
-      "name": "服装美饰",
-      "desc": "服装美饰活动：按文字点签到/领取/去完成/抽奖等按钮（页面流程版，待真机验证）",
-      "category": "京豆任务",
-      "engine": "webview",
-      "risky": false,
-      "url": "https://pro.m.jd.com/",
-      "match": "pro.m.jd.com",
-      "tokens": [
-        "__jdckFzms",
-        "JdckBg.log"
-      ],
-      "order": "",
-      "version": 1,
-      "bytes": 9062,
-      "sha256": "4b85d0f2e8fd787a6cada2af394c2108ed1d2a8ec28fc54e1d4764b282b3c056",
-      "enc": 1,
-      "cipherBytes": 9095,
-      "cipherSha256": "41ab503dc17fb83beb4d468df54228377d746a0c50893496875a701f68ed51c9",
-      "file": "jd_fzms.jds"
-    },
-    {
-      "id": "jd_hxj",
-      "name": "滑雪季",
-      "desc": "滑雪季：签到 + 开始滑雪/抽奖 + 领取奖励（页面流程）",
-      "category": "京豆任务",
-      "engine": "webview",
-      "risky": false,
-      "url": "https://pro.m.jd.com/",
-      "match": "pro.m.jd.com",
-      "tokens": [
-        "__jdckHxj",
-        "JdckBg.log"
-      ],
-      "order": "",
-      "version": 1,
-      "bytes": 8997,
-      "sha256": "95b1e00804687f63c9799b0c466d6cf87857a00e8bba31de79d314f21a1fdaf6",
-      "enc": 1,
-      "cipherBytes": 9030,
-      "cipherSha256": "c010e2e26885193befbc996383bd7bcfbe8a773e592914f6b43b99a4f5d46091",
-      "file": "jd_hxj.jds"
     },
     {
       "id": "jd_jdts",
@@ -933,12 +933,12 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 1,
-      "bytes": 8980,
-      "sha256": "78241a6a9a4688b7d8d4dba19524790b1e95cbeeb90c7f65e1e453c8c41638da",
+      "version": 2,
+      "bytes": 8765,
+      "sha256": "fd4ba3e1e4789cbad9f0bb0084d1be71a4876d3df87c177009bd64de7963ee62",
       "enc": 1,
-      "cipherBytes": 9013,
-      "cipherSha256": "e4b3050f03747371c1e695e8cf835a7adeae035f8ca38d72e1f189b8ec1e473a",
+      "cipherBytes": 8798,
+      "cipherSha256": "975edb7ff5d166c81dbefc0505161e190680e2a4ce405ad36ff8c8e601d56311",
       "file": "jd_jdts.jds"
     },
     {
@@ -960,7 +960,7 @@
       "sha256": "ea3a0025410400408af0d1325d9d6b2c1194a1c92fb93f2f037ff531c1b7ef51",
       "enc": 1,
       "cipherBytes": 8765,
-      "cipherSha256": "33dce79ba6a684f2b0f207ce924ea6c1a84c26c18838b0099227ae05f07adbdf",
+      "cipherSha256": "764c6df789eea43aee5c2a76fff761fbeb359363dab8357ab18444e32903c6e5",
       "file": "jd_nygf.jds"
     },
     {
@@ -977,12 +977,12 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 1,
-      "bytes": 8481,
-      "sha256": "7faea8b5de0478502270326edc2b04ae4e6976dddd71866a5397955c6f4d3bfb",
+      "version": 2,
+      "bytes": 8614,
+      "sha256": "d152d8eb3e7905ac37acb35c5fc2101d9e8486e3a01769de51198788112c5280",
       "enc": 1,
-      "cipherBytes": 8514,
-      "cipherSha256": "dc47fe282121d3b9542f16d73977e217f48400706c0baaa9761dd6b843c363f6",
+      "cipherBytes": 8647,
+      "cipherSha256": "09691965c9b60d1a6912f69553cfb3cc79cbdb6e86e59c07d0c564c34aeade61",
       "file": "jd_kdxg.jds"
     },
     {
@@ -1004,7 +1004,7 @@
       "sha256": "c50008df553f3cfd17fbfdf8eefcc34b2aa3b0afab0a7b5506f1a984dcd45204",
       "enc": 1,
       "cipherBytes": 7263,
-      "cipherSha256": "5bf48a381dccfade38522a79920b27441387c7a42790ceb7d2fbcfe5bb55ce76",
+      "cipherSha256": "360e1be2aa61f61b2f87106f2b3f4c43a3763eea84ebf141a6de458d69fbd381",
       "file": "jd_kbmy.jds"
     },
     {
@@ -1026,7 +1026,7 @@
       "sha256": "116d097abdab1308097b1c02cf680ad2d6bf0e20855a3c5ff6e4b16512a9ca5f",
       "enc": 1,
       "cipherBytes": 7249,
-      "cipherSha256": "4f19de2015e1ba3d45b0368f0fb1e5f8ec63ec956105a3b02cbbc2b591494037",
+      "cipherSha256": "f2bd4c0885e50098821364f9cb405f75b499aa8305ef220b1c049ec0d70fd327",
       "file": "jd_lgjsh.jds"
     },
     {
@@ -1048,7 +1048,7 @@
       "sha256": "e2dada37f7c39781fe4a59ea3b3e73ef05142569b51362ffe0382c313a93c2c3",
       "enc": 1,
       "cipherBytes": 38242,
-      "cipherSha256": "2d7508e74efdbc23e13ba74e6bf22023dfddb8dcd3f4d6b8ec9514ee52468f3b",
+      "cipherSha256": "dae6983ea956252c75e47056465f0d33592959f95cc2dc8af2b255687acc2e39",
       "file": "jd_lsxd.jds"
     },
     {
@@ -1070,7 +1070,7 @@
       "sha256": "fc3b3ddc5ede05f36f5129c6eac5ad139319ca48209e53cc1fbc19a128f04bcb",
       "enc": 1,
       "cipherBytes": 32018,
-      "cipherSha256": "fa039fd9fc618bba8292ebaac1d2e0913f71647b0f8b5e45a9836f82bfb5cba3",
+      "cipherSha256": "64c84f6ee2c1ea9415f265b169abad51411eceee4329a0961701ead6489d88a5",
       "file": "jd_qyzxld.jds"
     },
     {
@@ -1092,7 +1092,7 @@
       "sha256": "d3a1e5b77377b0c4b0cae2e232515a62570f792e3a97e72b3f10b0af88b45613",
       "enc": 1,
       "cipherBytes": 22201,
-      "cipherSha256": "dd12899d79fc1b36eecc9824d83c78408b634196e43fb068d529e426c6656e41",
+      "cipherSha256": "ad3a357c7e4098e0e10360c19bb06b099fce3b7bcb10879b52a4ca01e33130aa",
       "file": "jd_wyqdzx.jds"
     },
     {
@@ -1114,7 +1114,7 @@
       "sha256": "2263e978c741ea37155ea585dc4cb21af52de953c1d4b029a08f9d0f55aac399",
       "enc": 1,
       "cipherBytes": 16127,
-      "cipherSha256": "7b9998e4c5ff856a54f6b4f8f1dca3c519095d1c620f096cb46fa485f4d2b205",
+      "cipherSha256": "6020b9a6957f948f19638c9186e804c63be7549cbb17e2a1b403eb50c8a8c085",
       "file": "jd_jdms.jds"
     },
     {
@@ -1136,7 +1136,7 @@
       "sha256": "fffbff8e0591bfd53a6f347ffeaf03cef1c9454f0d708595b0bcbbaaee5b7289",
       "enc": 1,
       "cipherBytes": 13183,
-      "cipherSha256": "4d94b84dfb632692955602e72dac609dafd2d4d59f3c000b2a0d05bd72d61002",
+      "cipherSha256": "1aa5ed4dad4bc66ba1a31b74a729abf601e9d5823cfbd5c4535712bfb146bd11",
       "file": "jd_qzqd.jds"
     },
     {
@@ -1158,7 +1158,7 @@
       "sha256": "68a75aa6d5ef64771d8ed55736459a8c1670c0b80371cf5f86388d9829b94fa8",
       "enc": 1,
       "cipherBytes": 9237,
-      "cipherSha256": "34462fb318d2afe1ec1e2deb7f5450e38491225d1a1ee82de058398c2119ecc0",
+      "cipherSha256": "ea488f28262fea42e4174a40ef2a354720a3c95b49bf69da43e2542a6c846c31",
       "file": "jd_jdxy.jds"
     },
     {
@@ -1180,7 +1180,7 @@
       "sha256": "4ba34cf9df78ad206d42867fa898beae4f4a24319d24ba1c45709815107cdbbb",
       "enc": 1,
       "cipherBytes": 9154,
-      "cipherSha256": "9008b1412b0ffe1b9cec9d8f9216e9d696ceba75723a272d21a47bb35ddf5d1b",
+      "cipherSha256": "df2606b1d251ab2c858b952699a2c60f5b294d9036205267bacedd18e2e236ea",
       "file": "jd_beansign.jds"
     },
     {
@@ -1202,7 +1202,7 @@
       "sha256": "3a7d63688cbf8c53e9dcdd66741a4437b42594d7fa116ce639e93df5d6c7f7ee",
       "enc": 1,
       "cipherBytes": 9120,
-      "cipherSha256": "7ee96107c3b993c9804cf8e6bb8e0bf87b08dfed8f4195da6d532e7e70f3c384",
+      "cipherSha256": "7c54954d9bbfaa7a5619e0460aca15b9e9fe597eb143d0b5d778b718d50cd5b4",
       "file": "jd_jdfw.jds"
     },
     {
@@ -1224,7 +1224,7 @@
       "sha256": "1a5326e43d521da7eb2752e5d72dcb7fa254babad44938c0ac762b93da8038af",
       "enc": 1,
       "cipherBytes": 17759,
-      "cipherSha256": "617afd00c55f0d9cdd5f57c75dff9dbaf50dc5b506cfb540e1c3ca6f31647856",
+      "cipherSha256": "f2f653f8cc2418dec8c5c4b29805328e1d509ad6f7799113927fabb41312f154",
       "file": "jd_lqzx.jds"
     },
     {
@@ -1241,12 +1241,12 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 1,
-      "bytes": 9073,
-      "sha256": "fe678c0d4831227fa292c7fe7abaf1ce4eb128e8242eecab07a62415a29fadd2",
+      "version": 2,
+      "bytes": 7728,
+      "sha256": "e114e894a7e934d22d06deb6bf20cd3b6ab92c8f934dfe8f3e0472dd89cd6ede",
       "enc": 1,
-      "cipherBytes": 9106,
-      "cipherSha256": "6deb8c6fb5d5774035dcb35b1080e1bf203a412bf267b004fd10341605191cd6",
+      "cipherBytes": 7761,
+      "cipherSha256": "c01b6162953e1eae6a84c66ffb08fdc18bbfea106666aedda782a833ab629d24",
       "file": "jd_gjbt.jds"
     },
     {
@@ -1268,7 +1268,7 @@
       "sha256": "8fd64f650f93e956818da45a25b6c233345f3af205824e88d8ab5d67a6929ff5",
       "enc": 1,
       "cipherBytes": 38550,
-      "cipherSha256": "dd35f8ab4c1305dd01fcdecc22d3c0dfaaba49919a255792884010c966a3748d",
+      "cipherSha256": "e69e1c8a2d3acadec53b2c9a1be812d504cc4c39bbb3e0698614ce270bc67f22",
       "file": "jd_jrzd.jds"
     },
     {
@@ -1290,7 +1290,7 @@
       "sha256": "4bce72403ae8d3eea2aa3826fdb83eef3dfb801f3c7bf9cd00c1ac4fbaae3908",
       "enc": 1,
       "cipherBytes": 28914,
-      "cipherSha256": "9fb0893720e99ca56785a1817e5b9b151f6891d6336c0f347ff0c4b1af696b24",
+      "cipherSha256": "c32f5ac93c5a71fbc607e2f6633b27f752ee6515aaf1659f6145c5554b4fcd4b",
       "file": "jd_jrdl.jds"
     },
     {
@@ -1334,7 +1334,7 @@
       "sha256": "c1e585e6846721ab09356228c1a51ffede04de24bc3432a62cc931278279d44c",
       "enc": 1,
       "cipherBytes": 23005,
-      "cipherSha256": "7237388d0bea8a9bc291d0b27b228d24190a57fb2d6d64a4fc6e85f6145d778a",
+      "cipherSha256": "6c368acb0585e947fca43ec700e988185108da73d296b0f19281d69aa06ef6c1",
       "file": "jd_jrld.jds"
     },
     {
@@ -1356,7 +1356,7 @@
       "sha256": "a77942808fae61866745c2220e54c88570d72e6313a41677431ba926fe253349",
       "enc": 1,
       "cipherBytes": 21202,
-      "cipherSha256": "dbb902721f31470b277868b25b1c752e3af93a20011876a4673428c28370e6ee",
+      "cipherSha256": "52e9d1af9588ed140d35075d210134b141d5eed67e84d8ca02c67b54b85457c7",
       "file": "jd_byzl.jds"
     },
     {
@@ -1373,12 +1373,12 @@
         "JdckBg.log"
       ],
       "order": "",
-      "version": 3,
-      "bytes": 14171,
-      "sha256": "16a2e5a73888430992b32e6c399e5da9ad37e1cff03146688b93215e272484ef",
+      "version": 4,
+      "bytes": 14215,
+      "sha256": "ed31f0b434094c55943cd34ceae8658b89bd8946d9cd293017d7580899610792",
       "enc": 1,
-      "cipherBytes": 14204,
-      "cipherSha256": "1398eb46b19a75ca3db08ca8b94e4c543f4ca9431f7b7b4cd0951dc26b03bf18",
+      "cipherBytes": 14248,
+      "cipherSha256": "1e65ba56ffe4cf7c951f974fa6072dab317747dfe99e959654829950fb7127ce",
       "file": "jd_jrtz.jds"
     },
     {
@@ -1422,7 +1422,7 @@
       "sha256": "215693cbc30c1e0e782045683be5e0d741345a99c437b7215517356e401039e8",
       "enc": 1,
       "cipherBytes": 11180,
-      "cipherSha256": "7b1db589a00de6e5fd14b1b21b8885bda45d3243b18dfa470e800c1b878db865",
+      "cipherSha256": "c2009c6420737e73050bea1cabfe59fe88261ba5a9974f590d7fd78002b96fb5",
       "file": "jd_beans_7days_new.jds"
     },
     {
@@ -1444,7 +1444,7 @@
       "sha256": "dddad331fbd652c107dddee806e52af538df7eb82c3f6e5b235017e04bccb88f",
       "enc": 1,
       "cipherBytes": 5888,
-      "cipherSha256": "a772e9622579ff5eaa0ca3093c57afc57f83a1fc284eb1f788049a0fd7311e92",
+      "cipherSha256": "766c351be39909230df90bbea50d1834aebc44823c574f54785d698aeead39c9",
       "file": "jd_sytj.jds"
     },
     {
@@ -1466,7 +1466,7 @@
       "sha256": "851ea8e6d1326273af95639b784ca988147459876fb323963d5c5531344b0848",
       "enc": 1,
       "cipherBytes": 3998,
-      "cipherSha256": "15383fddcb6959fb55e52a41bfc44c8cb779b203adbbc33e7e7922bdef113405",
+      "cipherSha256": "583f717d802591b3f77a2e6e523e524de72b4918d79650c885d5fee68f972885",
       "file": "jd_weblogin.jds"
     },
     {
@@ -1488,7 +1488,7 @@
       "sha256": "88498dbcfe2cea76661271daf57a842ec6c513732c6066dfbe6acc5019794cb6",
       "enc": 1,
       "cipherBytes": 2685,
-      "cipherSha256": "6c154075c0b844ecd7e6169118014f94d751349c590373136ef15e4e3ac4839b",
+      "cipherSha256": "c0cc69ffbd697ed59b7b26935319bf9fe11319f49b994ef6d3317b53cef33793",
       "file": "jd_ckdump.jds"
     },
     {
@@ -1510,7 +1510,7 @@
       "sha256": "b077e9f9a236053d93a67c4c461dbdc3b838e1e4c7f14edc324b1a4b3190fd56",
       "enc": 1,
       "cipherBytes": 2458,
-      "cipherSha256": "8142690e1332ce55c92deb28b5becdb05d183edc1c1e3884beafa0595b130d72",
+      "cipherSha256": "ddf7ac68037ae60716bc5692bdba1af99cdd82a5868f4379b4bab4c8b6e0b956",
       "file": "jd_diag_lqzx.jds"
     }
   ]
