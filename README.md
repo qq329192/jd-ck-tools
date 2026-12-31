@@ -46,6 +46,7 @@
 | [`panel/_maint_patch_guard.py`](panel/_maint_patch_guard.py) | 守护入口，订阅覆盖后负责补回 |
 | [`panel/task300.json`](panel/task300.json) | 守护任务定义（`*/20`）+ 订阅钩子配置 |
 | [`panel/README.md`](panel/README.md) | 部署步骤与常见坑 |
+| [`panel/install-live.sh`](panel/install-live.sh) | 直播线报全自动一键安装：一条命令装齐面板侧+TG抓取侧，见 [`panel/LIVE-README.md`](panel/LIVE-README.md) |
 
 > [!NOTE]
 > 本仓库只放**编译好的 APK 与面板侧脚本**，不含 App 源码。
