@@ -1,6 +1,6 @@
 {
-  "v": "1.69.29",
-  "c": 174,
-  "note": "单独直播采集页：参数全可调、每日上限默认不限；凭据来源可选主站/特价版分流",
-  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.29"
+  "v": "1.69.30",
+  "c": 175,
+  "note": "修脚本下载失败(#3)、鸿蒙VPN IPv6接管(#2)",
+  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.30"
 }
