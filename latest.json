@@ -1,6 +1,6 @@
 {
-  "v": "1.69.30",
-  "c": 175,
-  "note": "修脚本下载失败(#3)、鸿蒙VPN IPv6接管(#2)",
-  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.30"
+  "v": "1.69.31",
+  "c": 176,
+  "note": "直播采集房间保留24小时自动清理",
+  "url": "https://github.com/qq329192/jd-ck-tools/releases/tag/lsp-v1.69.31"
 }
